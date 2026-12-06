@@ -1,0 +1,23 @@
+ManifestFileVersion: 0
+UnityVersion: 6000.3.1f1
+CRC: 1154657992
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: b98c8c4e94728f464633bb0c2668d43d
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: bc9f87c7e64ff656997db0f2b2a91703
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 04e7ac0e6fb47d9476d12db92c0457e3
+HashAppended: 0
+ClassTypes:
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 213
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Resources/CardArtwork/Magic/LowGravity.png
+Dependencies: []

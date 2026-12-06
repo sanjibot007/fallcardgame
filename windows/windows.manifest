@@ -1,0 +1,273 @@
+ManifestFileVersion: 0
+UnityVersion: 6000.3.1f1
+CRC: 3821500375
+HashAppended: 0
+AssetBundleManifest:
+  AssetBundleInfos:
+    Info_0:
+      Name: artwork-de379b71ee0c150de100dfe0b504fdd7.bundle
+      Dependencies: {}
+    Info_1:
+      Name: artwork-3736dfb676a90b4aca053c36b7b5c0ad.bundle
+      Dependencies: {}
+    Info_2:
+      Name: artwork-e99519b692657b19f2eb19edd7f5893c.bundle
+      Dependencies: {}
+    Info_3:
+      Name: artwork-ccd16db3d031d5a684ca858ab66ec6ff.bundle
+      Dependencies: {}
+    Info_4:
+      Name: artwork-9621156aabad90c10a97c55df90cbaf6.bundle
+      Dependencies: {}
+    Info_5:
+      Name: artwork-e3cd153adba25a92cdc371145213cce9.bundle
+      Dependencies: {}
+    Info_6:
+      Name: artwork-ee3acccb8d2dddcd5fd8044d204f5131.bundle
+      Dependencies: {}
+    Info_7:
+      Name: artwork-bd9d5ae22b23f9e868a6d6fa0886c8f3.bundle
+      Dependencies: {}
+    Info_8:
+      Name: artwork-d0cccde6fb9766b834de0071629735cd.bundle
+      Dependencies: {}
+    Info_9:
+      Name: artwork-7c6839fec6a55d035c17f8829bfd0b2e.bundle
+      Dependencies: {}
+    Info_10:
+      Name: artwork-822d58b0eb831f86c32bd0311bb86b00.bundle
+      Dependencies: {}
+    Info_11:
+      Name: artwork-ab504c9ec84f336f04e77d007b4c3f93.bundle
+      Dependencies: {}
+    Info_12:
+      Name: artwork-9bf97e9d373f9ef4e908942c59a7a8e8.bundle
+      Dependencies: {}
+    Info_13:
+      Name: artwork-da6cfae205585ca1cbb3bf9867daaf38.bundle
+      Dependencies: {}
+    Info_14:
+      Name: artwork-d39b041ee71f6365f1a40f13f1d572fc.bundle
+      Dependencies: {}
+    Info_15:
+      Name: artwork-28af62bf360d5b565355b67d12e5608b.bundle
+      Dependencies: {}
+    Info_16:
+      Name: artwork-bdf6a3215026d05ec0bce55547345b2d.bundle
+      Dependencies: {}
+    Info_17:
+      Name: artwork-1a08dab8392987d5d835d2c9264b7abd.bundle
+      Dependencies: {}
+    Info_18:
+      Name: artwork-133dba8cefb2a4cb062eb76927b0f062.bundle
+      Dependencies: {}
+    Info_19:
+      Name: artwork-3845f6a271d26892997388853649cbd5.bundle
+      Dependencies: {}
+    Info_20:
+      Name: artwork-d864ae59a7f3fc3e297c7a0c2f32d47d.bundle
+      Dependencies: {}
+    Info_21:
+      Name: artwork-99778f692769d0b9a0dbed839f9450fa.bundle
+      Dependencies: {}
+    Info_22:
+      Name: artwork-0c60dbdf8ab8aaae5b51110ce6052c1f.bundle
+      Dependencies: {}
+    Info_23:
+      Name: artwork-fc4d7a8435d1ad75de1b7fefb4ae44c5.bundle
+      Dependencies: {}
+    Info_24:
+      Name: artwork-bc3d19fa8c77685aaa1fb6310227df37.bundle
+      Dependencies: {}
+    Info_25:
+      Name: artwork-41374ce2707b098d9928410c410f9fd6.bundle
+      Dependencies: {}
+    Info_26:
+      Name: artwork-688c278f94a9243b6edd7ac0f4e2716a.bundle
+      Dependencies: {}
+    Info_27:
+      Name: artwork-8b3a6a954f9fb95c9383d1368d5f5344.bundle
+      Dependencies: {}
+    Info_28:
+      Name: artwork-23dd4758f0d217b5bc5c8b72d57a70fc.bundle
+      Dependencies: {}
+    Info_29:
+      Name: artwork-4a1162ec454af342b186036477e32423.bundle
+      Dependencies: {}
+    Info_30:
+      Name: artwork-db2fa796a8b1df3d17ade5784cc07ed1.bundle
+      Dependencies: {}
+    Info_31:
+      Name: artwork-2bc8242d7d479dea1010c5ea5385cb8f.bundle
+      Dependencies: {}
+    Info_32:
+      Name: artwork-452d6e959d84618fc99f307105292972.bundle
+      Dependencies: {}
+    Info_33:
+      Name: artwork-2fc2a0be96be84afaf44c2c6c4ef97cf.bundle
+      Dependencies: {}
+    Info_34:
+      Name: artwork-7849f3b84f812659b0fd0af19cc54bf4.bundle
+      Dependencies: {}
+    Info_35:
+      Name: artwork-2285453573ffb986099093b49d25345a.bundle
+      Dependencies: {}
+    Info_36:
+      Name: artwork-9740f4d6929de96f7aaad098be1c5771.bundle
+      Dependencies: {}
+    Info_37:
+      Name: artwork-b720d04312035fadef954be7ad2014c6.bundle
+      Dependencies: {}
+    Info_38:
+      Name: artwork-7564f85779bf048b15635d0b78b81dda.bundle
+      Dependencies: {}
+    Info_39:
+      Name: artwork-1b228c60091f198530f9aa5bfbe37315.bundle
+      Dependencies: {}
+    Info_40:
+      Name: artwork-a634d5d7d7cb3ab0374f3d2cd0369652.bundle
+      Dependencies: {}
+    Info_41:
+      Name: artwork-8528ccaef370e5a69c96f3f3c726be39.bundle
+      Dependencies: {}
+    Info_42:
+      Name: artwork-2bd818d4904e51d488f0280688a9dc6c.bundle
+      Dependencies: {}
+    Info_43:
+      Name: artwork-b875ba2771d3d91f52cec1c5d7cac431.bundle
+      Dependencies: {}
+    Info_44:
+      Name: artwork-7dd378cfca9eb39134b9ed132a3f5d32.bundle
+      Dependencies: {}
+    Info_45:
+      Name: artwork-5bf3fb91e1cd94daa5f723b68186118b.bundle
+      Dependencies: {}
+    Info_46:
+      Name: artwork-1b47cee32564fbeef39e6e75341dc150.bundle
+      Dependencies: {}
+    Info_47:
+      Name: artwork-fd62f3848bbb4e7c7fb96aa3615eb37f.bundle
+      Dependencies: {}
+    Info_48:
+      Name: artwork-863ea5a6d0f8d4dabc566ef0d5a2dd2d.bundle
+      Dependencies: {}
+    Info_49:
+      Name: artwork-0385325b2c869ed3a0b0593efa4c9bbe.bundle
+      Dependencies: {}
+    Info_50:
+      Name: artwork-4d5320e692965769b711c6473b4eecb1.bundle
+      Dependencies: {}
+    Info_51:
+      Name: artwork-df933ffdc80292368fc35ba37cb5bf0e.bundle
+      Dependencies: {}
+    Info_52:
+      Name: artwork-0a102ead0f952b322992fa9588f87f28.bundle
+      Dependencies: {}
+    Info_53:
+      Name: artwork-38a69d8b168ebc6a1b50def0235e2c65.bundle
+      Dependencies: {}
+    Info_54:
+      Name: artwork-48a2757c36b6d2c73e2f8200214a26a0.bundle
+      Dependencies: {}
+    Info_55:
+      Name: artwork-e9a3863c9ec95e47192c702c8a51029b.bundle
+      Dependencies: {}
+    Info_56:
+      Name: artwork-fd58bb6fdd182e0f315bd4d00216971d.bundle
+      Dependencies: {}
+    Info_57:
+      Name: artwork-ef4e9461c8f4a23ad64f4f7e2dff7415.bundle
+      Dependencies: {}
+    Info_58:
+      Name: artwork-96261bd798ba30563ec34748ab635c96.bundle
+      Dependencies: {}
+    Info_59:
+      Name: artwork-47c8b9bedf52b196abd9d1310430deec.bundle
+      Dependencies: {}
+    Info_60:
+      Name: artwork-b24b5f4e44dbce5becbe1623954ce907.bundle
+      Dependencies: {}
+    Info_61:
+      Name: artwork-ee90534a67c2ef667d299e3281e914d2.bundle
+      Dependencies: {}
+    Info_62:
+      Name: artwork-3755a6c6daae787471ac8da66b052d9a.bundle
+      Dependencies: {}
+    Info_63:
+      Name: artwork-0b8cc4cdbf9c22d5a849f98e564c1d13.bundle
+      Dependencies: {}
+    Info_64:
+      Name: artwork-47b9798482be6de60ad36f0f5e73d724.bundle
+      Dependencies: {}
+    Info_65:
+      Name: artwork-036ce12d990a2c91862e0e7c69a2444f.bundle
+      Dependencies: {}
+    Info_66:
+      Name: artwork-0e4cb42d206a3f5508e60a1f70ecc2c6.bundle
+      Dependencies: {}
+    Info_67:
+      Name: artwork-708fd0792da7e11bc7910e50335e2d87.bundle
+      Dependencies: {}
+    Info_68:
+      Name: artwork-dece3d172115b15bc5422a28cae6f63b.bundle
+      Dependencies: {}
+    Info_69:
+      Name: artwork-f84117627c11997a455605de920150fc.bundle
+      Dependencies: {}
+    Info_70:
+      Name: artwork-3d15634e3e6bd4298811dc651bb6af40.bundle
+      Dependencies: {}
+    Info_71:
+      Name: artwork-4fecaa3b7be3c490f8e92cc8c3949e5b.bundle
+      Dependencies: {}
+    Info_72:
+      Name: artwork-6f8d34a9540527de06befc598c223823.bundle
+      Dependencies: {}
+    Info_73:
+      Name: artwork-6293744ce5e4aea0a65f0675c8717ff6.bundle
+      Dependencies: {}
+    Info_74:
+      Name: artwork-d2b9da0f1dc282b6d6bcffa4ed6f16b6.bundle
+      Dependencies: {}
+    Info_75:
+      Name: artwork-8bf458535289533f1aab025fc20690e3.bundle
+      Dependencies: {}
+    Info_76:
+      Name: artwork-68a6910065ed268045611284daa370fd.bundle
+      Dependencies: {}
+    Info_77:
+      Name: artwork-d0ac47c1938594e39d805cdbc70d7308.bundle
+      Dependencies: {}
+    Info_78:
+      Name: artwork-871cc963f0a051c4e544305e2eedfaf2.bundle
+      Dependencies: {}
+    Info_79:
+      Name: artwork-d8ffb164143c309e942c786233f66bcb.bundle
+      Dependencies: {}
+    Info_80:
+      Name: artwork-53922086c89e46564e8131847bf714a2.bundle
+      Dependencies: {}
+    Info_81:
+      Name: artwork-0cc1a705c362dcf9b4c0505ab50fb1dc.bundle
+      Dependencies: {}
+    Info_82:
+      Name: artwork-78e1dff26fcca0b9eedc757f5dc39db5.bundle
+      Dependencies: {}
+    Info_83:
+      Name: artwork-7459d50a69a963396c8fcc03539c47db.bundle
+      Dependencies: {}
+    Info_84:
+      Name: artwork-98e51a2d7e48036eff738e1c07eb8d61.bundle
+      Dependencies: {}
+    Info_85:
+      Name: artwork-91daba2faaba5000ca20c7e4f7b9de3a.bundle
+      Dependencies: {}
+    Info_86:
+      Name: figure-b4a1b224e56d21a2d0784d85374723ae.bundle
+      Dependencies: {}
+    Info_87:
+      Name: artwork-5c962ea1ed9ff57ae88d6c09d84a81f2.bundle
+      Dependencies: {}
+    Info_88:
+      Name: artwork-57962808709cc9dd066734452b1d2380.bundle
+      Dependencies: {}

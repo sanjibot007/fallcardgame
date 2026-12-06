@@ -1,0 +1,23 @@
+ManifestFileVersion: 0
+UnityVersion: 6000.3.1f1
+CRC: 744331824
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 1a83fc5ad2de79698709f7aba0f8b3dc
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: bc9f87c7e64ff656997db0f2b2a91703
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 71cff2b3785cda7d1c8b0ee57d4760d9
+HashAppended: 0
+ClassTypes:
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 213
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/CardContentBuild/Artwork/32b65af5e98c4ce789101aca223aab3c.png
+Dependencies: []

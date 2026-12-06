@@ -1,0 +1,35 @@
+ManifestFileVersion: 0
+UnityVersion: 6000.3.1f1
+CRC: 3534494258
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 23ab1d929cfbf4c82e574b9bc1be4dc9
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 95fcc49bea9561007c79bdf2ad78e2e1
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: e2730640d83f6efab589085d8c2bb5f4
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 23
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 33
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Resources/794Figure.prefab
+Dependencies: []

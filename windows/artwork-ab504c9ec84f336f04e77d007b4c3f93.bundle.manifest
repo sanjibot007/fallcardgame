@@ -1,0 +1,23 @@
+ManifestFileVersion: 0
+UnityVersion: 6000.3.1f1
+CRC: 3354362630
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 6dfe32e2a7180e1570a1f83fc0b31da1
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: bc9f87c7e64ff656997db0f2b2a91703
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 35aa56a13b1073212b941bc97d99709f
+HashAppended: 0
+ClassTypes:
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 213
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Resources/CardArtwork/Magic/Battlefield.png
+Dependencies: []
