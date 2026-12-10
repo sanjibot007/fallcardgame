@@ -1,0 +1,2304 @@
+{
+    "version": 1,
+    "platform": "windows",
+    "assets": [
+        {
+            "key": "art:aab4d11b87154cf4ae8a2adfb08e66ae.png",
+            "file": "windows/artwork-3736dfb676a90b4aca053c36b7b5c0ad.bundle",
+            "hash": "5062fed2d0336c9950fb721c6a022639",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 4164964109
+        },
+        {
+            "key": "figure:f7aeff98cd134c89b844006e3ac4e08a",
+            "file": "windows/figure-f7aeff98cd134c89b844006e3ac4e08a-de9d553ec0065934f4644ef83b6d564b.bundle",
+            "hash": "de9d553ec0065934f4644ef83b6d564b",
+            "assetName": "figure",
+            "kind": "figure",
+            "crc": 0
+        },
+        {
+            "key": "sd:art:aab4d11b87154cf4ae8a2adfb08e66ae.png",
+            "file": "windows/artwork-edf27fb069e29154628a76379ec85043.bundle",
+            "hash": "37ea899fd280a6c35052772d7719101e",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 3898618031
+        },
+        {
+            "key": "art:fa83d0fe83f14b60bf62c3f4a6b65225.png",
+            "file": "windows/artwork-e99519b692657b19f2eb19edd7f5893c.bundle",
+            "hash": "8b8b560b4cf6a69d14e611e86903a0d3",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 4279342216
+        },
+        {
+            "key": "figure:f10478e296d949f1987b398954da1d5d",
+            "file": "windows/figure-f10478e296d949f1987b398954da1d5d-e8de46175b9bedd38f55e1d8312fe65c.bundle",
+            "hash": "e8de46175b9bedd38f55e1d8312fe65c",
+            "assetName": "figure",
+            "kind": "figure",
+            "crc": 0
+        },
+        {
+            "key": "sd:art:fa83d0fe83f14b60bf62c3f4a6b65225.png",
+            "file": "windows/artwork-122a5f1537d899f3a3ff9c1e2f5cc81d.bundle",
+            "hash": "cbf6c19a24f024de59059e1e1cc5e3ac",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 1569665456
+        },
+        {
+            "key": "art:8e1fbaa55ce64a76a042006c89c26f7f.png",
+            "file": "windows/artwork-e3cd153adba25a92cdc371145213cce9.bundle",
+            "hash": "1cd45a9334a93d2ae0f3ffa51dde9d93",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 1984837961
+        },
+        {
+            "key": "figure:0b16af09d4734fe0b1c583a7bfd9a829",
+            "file": "windows/figure-0b16af09d4734fe0b1c583a7bfd9a829-1093970fb3116fbf4815a15ad7a7514a.bundle",
+            "hash": "1093970fb3116fbf4815a15ad7a7514a",
+            "assetName": "figure",
+            "kind": "figure",
+            "crc": 0
+        },
+        {
+            "key": "sd:art:8e1fbaa55ce64a76a042006c89c26f7f.png",
+            "file": "windows/artwork-6bcd99c22c60194de3e55addacbe2cd3.bundle",
+            "hash": "f6767799ffb02ccf9e4a3425feda7de2",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 2317316322
+        },
+        {
+            "key": "art:79b851f6d9f9447a9fc1b5a8c1f5c650.png",
+            "file": "windows/artwork-ef4e9461c8f4a23ad64f4f7e2dff7415.bundle",
+            "hash": "26abb9240b9023e3f22789f3acb7993d",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 1981936472
+        },
+        {
+            "key": "figure:dba582c8ab6b4fda93027f0dc8020775",
+            "file": "windows/figure-dba582c8ab6b4fda93027f0dc8020775-86270b93b2d9ec9a50adfc389541bf6c.bundle",
+            "hash": "86270b93b2d9ec9a50adfc389541bf6c",
+            "assetName": "figure",
+            "kind": "figure",
+            "crc": 0
+        },
+        {
+            "key": "sd:art:79b851f6d9f9447a9fc1b5a8c1f5c650.png",
+            "file": "windows/artwork-f1335494c4dd0d2b6625bd419bd7052a.bundle",
+            "hash": "73583848ecd52dd3a1d860c08b82085d",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 4237644404
+        },
+        {
+            "key": "art:90c5ddb2d18f4118b51ad4a6a4eff4e5.png",
+            "file": "windows/artwork-dece3d172115b15bc5422a28cae6f63b.bundle",
+            "hash": "29206df49f5a6af54f3a789e42e70066",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 3202513528
+        },
+        {
+            "key": "figure:9a9c9be3484f455f9f738d6e74590a8b",
+            "file": "windows/figure-9a9c9be3484f455f9f738d6e74590a8b-0c96eea8532cf30edbbcb21381c1941d.bundle",
+            "hash": "0c96eea8532cf30edbbcb21381c1941d",
+            "assetName": "figure",
+            "kind": "figure",
+            "crc": 0
+        },
+        {
+            "key": "sd:art:90c5ddb2d18f4118b51ad4a6a4eff4e5.png",
+            "file": "windows/artwork-4f305cf3a2a793a5b52836d791b1a2fb.bundle",
+            "hash": "86cd4664be118529ec767bdb566f797e",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 3598059454
+        },
+        {
+            "key": "art:8896b8c24d134e6d8efcfeca6015092e.png",
+            "file": "windows/artwork-d8ffb164143c309e942c786233f66bcb.bundle",
+            "hash": "221b816f678b04f43f937cc1587e1389",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 2204389772
+        },
+        {
+            "key": "figure:3de3407eb5114856b28ccadbb80dee1b",
+            "file": "windows/figure-3de3407eb5114856b28ccadbb80dee1b-7daae72930348566bc98368cfb20e205.bundle",
+            "hash": "7daae72930348566bc98368cfb20e205",
+            "assetName": "figure",
+            "kind": "figure",
+            "crc": 0
+        },
+        {
+            "key": "sd:art:8896b8c24d134e6d8efcfeca6015092e.png",
+            "file": "windows/artwork-d98c4a6e781e593569d71ba305a35c18.bundle",
+            "hash": "6b33f8c77dce9142438cd067c024c8c9",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 1358983786
+        },
+        {
+            "key": "art:eb4567ff413945e681c78f8a2647923b.png",
+            "file": "windows/artwork-d0ac47c1938594e39d805cdbc70d7308.bundle",
+            "hash": "bfa4faa6ec0a7f2159083a053a070570",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 1229140216
+        },
+        {
+            "key": "figure:b919346042d34a79bee02b1e906bf19c",
+            "file": "windows/figure-b919346042d34a79bee02b1e906bf19c-32ad29948a4445a268a43fd641c04904.bundle",
+            "hash": "32ad29948a4445a268a43fd641c04904",
+            "assetName": "figure",
+            "kind": "figure",
+            "crc": 0
+        },
+        {
+            "key": "sd:art:eb4567ff413945e681c78f8a2647923b.png",
+            "file": "windows/artwork-05d0682f139fe847d76bf23502b21f9c.bundle",
+            "hash": "7751aa35ef75f57d7437bd9f1c65467a",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 1889531988
+        },
+        {
+            "key": "art:fe4abda1cc894ff49c4e4f33fb77b1e9.png",
+            "file": "windows/artwork-6293744ce5e4aea0a65f0675c8717ff6.bundle",
+            "hash": "124d0a77a089ddb665aeca595cbbe02c",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 3012509929
+        },
+        {
+            "key": "figure:5e0c3818d762417d8c9b56e2d25d09b6",
+            "file": "windows/figure-5e0c3818d762417d8c9b56e2d25d09b6-9b15209fc0b0030a6e2cf6dea1151535.bundle",
+            "hash": "9b15209fc0b0030a6e2cf6dea1151535",
+            "assetName": "figure",
+            "kind": "figure",
+            "crc": 0
+        },
+        {
+            "key": "sd:art:fe4abda1cc894ff49c4e4f33fb77b1e9.png",
+            "file": "windows/artwork-aa90312e4fafd6c4fb6988bf7ca0f650.bundle",
+            "hash": "d767e7598a19e973c5caff53581829ea",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 2349397994
+        },
+        {
+            "key": "art:519fcc13716a427fa885dd08ebf87ee6.png",
+            "file": "windows/artwork-b6c6e8c97e03148063b73bf93b7aec50.bundle",
+            "hash": "26d540ea4e523360cd219cc98914d511",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 1173638296
+        },
+        {
+            "key": "figure:76d180c179804fe1ac3c0de5404c541f",
+            "file": "windows/figure-76d180c179804fe1ac3c0de5404c541f-cb99e9a73c150be71cac895f0c1005c4.bundle",
+            "hash": "cb99e9a73c150be71cac895f0c1005c4",
+            "assetName": "figure",
+            "kind": "figure",
+            "crc": 0
+        },
+        {
+            "key": "sd:art:519fcc13716a427fa885dd08ebf87ee6.png",
+            "file": "windows/artwork-d4934aa1f48a50086f65b04611d3404f.bundle",
+            "hash": "d564741ef6462d18ad324a7d172edfd4",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 2750313030
+        },
+        {
+            "key": "art:ec61aca106ff449c9afd79fb773b5460.png",
+            "file": "windows/artwork-98e51a2d7e48036eff738e1c07eb8d61.bundle",
+            "hash": "3d4d03dd985d785f6f1edad09129e094",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 1970491718
+        },
+        {
+            "key": "figure:3f9c4879f384460da57fdac3b56a7422",
+            "file": "windows/figure-3f9c4879f384460da57fdac3b56a7422-0879825a3b1ef3a44c3dce89f5c92747.bundle",
+            "hash": "0879825a3b1ef3a44c3dce89f5c92747",
+            "assetName": "figure",
+            "kind": "figure",
+            "crc": 0
+        },
+        {
+            "key": "sd:art:ec61aca106ff449c9afd79fb773b5460.png",
+            "file": "windows/artwork-ea9691bf9f76cee7e96a1398da37e074.bundle",
+            "hash": "6a9a96330292961ab22d15ba85366780",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 1066015450
+        },
+        {
+            "key": "art:287ae274f6ca4443800339eec95b79c4.png",
+            "file": "windows/artwork-7459d50a69a963396c8fcc03539c47db.bundle",
+            "hash": "d9041a52ad486a4463fbcb1fe0672436",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 3076934986
+        },
+        {
+            "key": "figure:84a918630c7647b7a9f977224b137299",
+            "file": "windows/figure-84a918630c7647b7a9f977224b137299-2b618ff45aaece7a4f1cefe414c71bba.bundle",
+            "hash": "2b618ff45aaece7a4f1cefe414c71bba",
+            "assetName": "figure",
+            "kind": "figure",
+            "crc": 0
+        },
+        {
+            "key": "sd:art:287ae274f6ca4443800339eec95b79c4.png",
+            "file": "windows/artwork-50c619cf1f84d26d99c8ef3089dc1a98.bundle",
+            "hash": "4663849f927a1fe672314eb9d4d2e621",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 1017633629
+        },
+        {
+            "key": "art:4cfd7e6da7e14998a2c2a707eb0411d2.png",
+            "file": "windows/artwork-5c962ea1ed9ff57ae88d6c09d84a81f2.bundle",
+            "hash": "bc86ce3f351edcdc89d8edd5707416f2",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 2041460388
+        },
+        {
+            "key": "figure:ae63187352d349ac89b89f570330304a",
+            "file": "windows/figure-ae63187352d349ac89b89f570330304a-40a8951757d534f03adf6d8e6bd902f4.bundle",
+            "hash": "40a8951757d534f03adf6d8e6bd902f4",
+            "assetName": "figure",
+            "kind": "figure",
+            "crc": 0
+        },
+        {
+            "key": "sd:art:4cfd7e6da7e14998a2c2a707eb0411d2.png",
+            "file": "windows/artwork-175f23329dcef7f6f46cba8470165dc7.bundle",
+            "hash": "a7eec1b663ad7e0fee23e37f1bbf2c27",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 3746809989
+        },
+        {
+            "key": "art:aabfdaa0dd4540739288ac1378cba5e7.png",
+            "file": "windows/artwork-57962808709cc9dd066734452b1d2380.bundle",
+            "hash": "e02bfbaf4581edb5031e9afc49e94af7",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 2730876113
+        },
+        {
+            "key": "figure:ce50f342ef3e4e2285ac03d62e2a8dca",
+            "file": "windows/figure-ce50f342ef3e4e2285ac03d62e2a8dca-61a7414d76ff8e4915c5acc2d7c18ed2.bundle",
+            "hash": "61a7414d76ff8e4915c5acc2d7c18ed2",
+            "assetName": "figure",
+            "kind": "figure",
+            "crc": 0
+        },
+        {
+            "key": "sd:art:aabfdaa0dd4540739288ac1378cba5e7.png",
+            "file": "windows/artwork-d7b13381ae961482a44df9b54484cd11.bundle",
+            "hash": "c590145d284f655a82024767673f11f2",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 846115858
+        },
+        {
+            "key": "art:bd6af5cd07dd4380b16ed426eaf8b16c.png",
+            "file": "windows/artwork-bd9d5ae22b23f9e868a6d6fa0886c8f3.bundle",
+            "hash": "5d922f60ce53a05c17990033889afab3",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 2051744816
+        },
+        {
+            "key": "figure:749423f016484ec8b18e83585ae666e6",
+            "file": "windows/figure-749423f016484ec8b18e83585ae666e6-ab2371030fb4c1392e09607ebd171b08.bundle",
+            "hash": "ab2371030fb4c1392e09607ebd171b08",
+            "assetName": "figure",
+            "kind": "figure",
+            "crc": 0
+        },
+        {
+            "key": "sd:art:bd6af5cd07dd4380b16ed426eaf8b16c.png",
+            "file": "windows/artwork-df3a98d98dad621a6ae3b8cb531057f1.bundle",
+            "hash": "f1b425c2b1c53e7012375a3b41cbba5c",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 3150091978
+        },
+        {
+            "key": "art:22b3a4df0f9e4403a75bd174632d196c.png",
+            "file": "windows/artwork-48a2757c36b6d2c73e2f8200214a26a0.bundle",
+            "hash": "c42a7106ce877a8bd0c03c3ae7bb9a3b",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 1950816141
+        },
+        {
+            "key": "figure:6025fa8524474782b9b30f1724af9784",
+            "file": "windows/figure-6025fa8524474782b9b30f1724af9784-b17da5f1c710bf0876586202c2c12342.bundle",
+            "hash": "b17da5f1c710bf0876586202c2c12342",
+            "assetName": "figure",
+            "kind": "figure",
+            "crc": 0
+        },
+        {
+            "key": "sd:art:22b3a4df0f9e4403a75bd174632d196c.png",
+            "file": "windows/artwork-27afec4c740c4d15d45829a662bc4a82.bundle",
+            "hash": "a9fb847cb3f952b5a639bb6714419e39",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 4111383244
+        },
+        {
+            "key": "art:32b65af5e98c4ce789101aca223aab3c.png",
+            "file": "windows/artwork-e9a3863c9ec95e47192c702c8a51029b.bundle",
+            "hash": "1a83fc5ad2de79698709f7aba0f8b3dc",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 744331824
+        },
+        {
+            "key": "figure:a19b8d0623834e46bbea3fbfd7f27978",
+            "file": "windows/figure-a19b8d0623834e46bbea3fbfd7f27978-c2244ec8a5942a439de7b97613365517.bundle",
+            "hash": "c2244ec8a5942a439de7b97613365517",
+            "assetName": "figure",
+            "kind": "figure",
+            "crc": 0
+        },
+        {
+            "key": "sd:art:32b65af5e98c4ce789101aca223aab3c.png",
+            "file": "windows/artwork-cb33b394e8dd0a4e068f21ea0b6bf906.bundle",
+            "hash": "1bc547cb5becdadb59b897191de660ee",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 1668682495
+        },
+        {
+            "key": "art:c639a7aa48c84d7c886d8a74299d05a0.png",
+            "file": "windows/artwork-036ce12d990a2c91862e0e7c69a2444f.bundle",
+            "hash": "d85fa01d6653f3905c2b98e5382a728c",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 2973617893
+        },
+        {
+            "key": "figure:ddc8a1838bbd48a39496ad0591dc1ad1",
+            "file": "windows/figure-ddc8a1838bbd48a39496ad0591dc1ad1-410af2d7d2ba64170d520f82a8e90a9e.bundle",
+            "hash": "410af2d7d2ba64170d520f82a8e90a9e",
+            "assetName": "figure",
+            "kind": "figure",
+            "crc": 0
+        },
+        {
+            "key": "sd:art:c639a7aa48c84d7c886d8a74299d05a0.png",
+            "file": "windows/artwork-1ffca5febdfc5dfcf8ea8442b028128a.bundle",
+            "hash": "469eccebd2133936272cb300e2f6d240",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 3632450421
+        },
+        {
+            "key": "art:5fbbc30e79bb43b3aa519e32f172a348.png",
+            "file": "windows/artwork-47b9798482be6de60ad36f0f5e73d724.bundle",
+            "hash": "2424c7db2acf65517adfa563fba99dc3",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 2774787158
+        },
+        {
+            "key": "figure:55cd1cdc70e146a480028add49e14974",
+            "file": "windows/figure-55cd1cdc70e146a480028add49e14974-3c27b18787c3d95e3642577ee1121b3d.bundle",
+            "hash": "3c27b18787c3d95e3642577ee1121b3d",
+            "assetName": "figure",
+            "kind": "figure",
+            "crc": 0
+        },
+        {
+            "key": "sd:art:5fbbc30e79bb43b3aa519e32f172a348.png",
+            "file": "windows/artwork-01d691f3f3ecfdc33764ceb370b2cc66.bundle",
+            "hash": "d82054ea7e7b4bf44e48aed10e858d95",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 3604082890
+        },
+        {
+            "key": "art:e247ee8ad68245158e65dcd321c45188.png",
+            "file": "windows/artwork-4fecaa3b7be3c490f8e92cc8c3949e5b.bundle",
+            "hash": "4cb622e358887538bfa688255c7e85c0",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 709695805
+        },
+        {
+            "key": "figure:ca70d82c88bc4370a4c33ee89c1fd8bf",
+            "file": "windows/figure-ca70d82c88bc4370a4c33ee89c1fd8bf-bdc5326eeb33984f6b5c4fc5554a3a46.bundle",
+            "hash": "bdc5326eeb33984f6b5c4fc5554a3a46",
+            "assetName": "figure",
+            "kind": "figure",
+            "crc": 0
+        },
+        {
+            "key": "sd:art:e247ee8ad68245158e65dcd321c45188.png",
+            "file": "windows/artwork-8427660721310c0d224f1b896287ab11.bundle",
+            "hash": "92f8fdce1c166d2f6842c883c80f435f",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 1964928765
+        },
+        {
+            "key": "art:56360fbb978f4383a4940c198c48e930.png",
+            "file": "windows/artwork-7c6839fec6a55d035c17f8829bfd0b2e.bundle",
+            "hash": "4816cf2fb1a23de49dbad8ce5971c591",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 3350639317
+        },
+        {
+            "key": "figure:e1e45f88a9c0461a9335bd6f46eab730",
+            "file": "windows/figure-e1e45f88a9c0461a9335bd6f46eab730-54cf68ee05882c90db770321f4d400a2.bundle",
+            "hash": "54cf68ee05882c90db770321f4d400a2",
+            "assetName": "figure",
+            "kind": "figure",
+            "crc": 0
+        },
+        {
+            "key": "sd:art:56360fbb978f4383a4940c198c48e930.png",
+            "file": "windows/artwork-d8a9fa7f4f7bd47d14ffd40326c561e3.bundle",
+            "hash": "86c92eef597992c7c7cb29e95044e8ed",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 621165774
+        },
+        {
+            "key": "art:16888b66f031457991db9d92838dd420.png",
+            "file": "windows/artwork-0e4cb42d206a3f5508e60a1f70ecc2c6.bundle",
+            "hash": "3ef5a4f295c6e6ee7238afebe5a45a6e",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 1606811677
+        },
+        {
+            "key": "figure:ec255a06a7d64f88b712cec7aa31c449",
+            "file": "windows/figure-ec255a06a7d64f88b712cec7aa31c449-815e67ddce8a0d3c83a822c13a295244.bundle",
+            "hash": "815e67ddce8a0d3c83a822c13a295244",
+            "assetName": "figure",
+            "kind": "figure",
+            "crc": 0
+        },
+        {
+            "key": "sd:art:16888b66f031457991db9d92838dd420.png",
+            "file": "windows/artwork-7edd09f703fe8315342577a3e7d269a0.bundle",
+            "hash": "26612016c8c6d808f54d112304bc62b9",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 1893876602
+        },
+        {
+            "key": "art:4facb582cecf4688b4380bb6c0abf47e.png",
+            "file": "windows/artwork-8bf458535289533f1aab025fc20690e3.bundle",
+            "hash": "c7c324c8198767ca37f47820910e8ffd",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 2831577759
+        },
+        {
+            "key": "figure:4ff028b9cd42491a9f9612172c19746c",
+            "file": "windows/figure-4ff028b9cd42491a9f9612172c19746c-aaf6594f3b3926e39e29375e16a7e312.bundle",
+            "hash": "aaf6594f3b3926e39e29375e16a7e312",
+            "assetName": "figure",
+            "kind": "figure",
+            "crc": 0
+        },
+        {
+            "key": "sd:art:4facb582cecf4688b4380bb6c0abf47e.png",
+            "file": "windows/artwork-08ec10d220d5aee1af9596688e69b6fc.bundle",
+            "hash": "acb9949bfc7ae0b294b7cafa59d34a7d",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 644862229
+        },
+        {
+            "key": "art:ec1d03c981a94bd9a2088b547e98cd50.png",
+            "file": "windows/artwork-708fd0792da7e11bc7910e50335e2d87.bundle",
+            "hash": "eeb2555e66803eb33dfc0d6d890eb0fd",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 1934347669
+        },
+        {
+            "key": "figure:66a1b8f8d1344950a02bc4541fbd4226",
+            "file": "windows/figure-66a1b8f8d1344950a02bc4541fbd4226-409db02db633e3ba84689abe51b5625e.bundle",
+            "hash": "409db02db633e3ba84689abe51b5625e",
+            "assetName": "figure",
+            "kind": "figure",
+            "crc": 0
+        },
+        {
+            "key": "sd:art:ec1d03c981a94bd9a2088b547e98cd50.png",
+            "file": "windows/artwork-24b513a6b99a3697e4f60c22a87389a5.bundle",
+            "hash": "671cb1d5156b1ec51b45b296316a6221",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 3066238283
+        },
+        {
+            "key": "art:259989f8bdb94ea69c41c0d45e377797.png",
+            "file": "windows/artwork-0b8cc4cdbf9c22d5a849f98e564c1d13.bundle",
+            "hash": "ce7a6d2282379521a48f8a29ee114c01",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 2676657344
+        },
+        {
+            "key": "figure:8f8ed5d5afde4eb5b0d69c7aba84ed54",
+            "file": "windows/figure-8f8ed5d5afde4eb5b0d69c7aba84ed54-d532f4823d0a2f49f53abc7b6ce271ec.bundle",
+            "hash": "d532f4823d0a2f49f53abc7b6ce271ec",
+            "assetName": "figure",
+            "kind": "figure",
+            "crc": 0
+        },
+        {
+            "key": "sd:art:259989f8bdb94ea69c41c0d45e377797.png",
+            "file": "windows/artwork-4b4e8a298db370ca4eab60f1150a0a2c.bundle",
+            "hash": "040045973d1c4428519386dbbb9ac624",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 1892789404
+        },
+        {
+            "key": "art:5345a24545d24102b314e0ca79f95bf7.png",
+            "file": "windows/artwork-f84117627c11997a455605de920150fc.bundle",
+            "hash": "ce070d3becb7bf26b79c09acf9df9438",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 3365951082
+        },
+        {
+            "key": "figure:df898ff6c1554eee9b4ec29b5b6fca62",
+            "file": "windows/figure-df898ff6c1554eee9b4ec29b5b6fca62-39df34ee873d72b6254d90548fb293c0.bundle",
+            "hash": "39df34ee873d72b6254d90548fb293c0",
+            "assetName": "figure",
+            "kind": "figure",
+            "crc": 0
+        },
+        {
+            "key": "sd:art:5345a24545d24102b314e0ca79f95bf7.png",
+            "file": "windows/artwork-9117aa01dd8dc66b50eb9ee98833f908.bundle",
+            "hash": "5122aed47db44ec96695401a859c8300",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 1896479697
+        },
+        {
+            "key": "art:16f09a41029b46b3a99c2e2901e02a17.png",
+            "file": "windows/artwork-3d15634e3e6bd4298811dc651bb6af40.bundle",
+            "hash": "3ef781eb1e9c59757deec91d1d5a3c53",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 1214736774
+        },
+        {
+            "key": "figure:e2bad960f1b34b61a4bc00f3362b67fc",
+            "file": "windows/figure-e2bad960f1b34b61a4bc00f3362b67fc-d44b600618fabb7a10e78c80d47d3741.bundle",
+            "hash": "d44b600618fabb7a10e78c80d47d3741",
+            "assetName": "figure",
+            "kind": "figure",
+            "crc": 0
+        },
+        {
+            "key": "sd:art:16f09a41029b46b3a99c2e2901e02a17.png",
+            "file": "windows/artwork-fe8a4411bf4aeded05453b509985844e.bundle",
+            "hash": "24813342c659097fd71d4589233cb9a3",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 3637988109
+        },
+        {
+            "key": "art:b59556553b4c4519b2885cd72a474410.png",
+            "file": "windows/artwork-fd58bb6fdd182e0f315bd4d00216971d.bundle",
+            "hash": "997bb67ab4e2ddf5b4a034d88268d38d",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 3645219340
+        },
+        {
+            "key": "figure:0b047b648bff469bb2847405e76b4510",
+            "file": "windows/figure-0b047b648bff469bb2847405e76b4510-db7839a03435b47b089be154603bd292.bundle",
+            "hash": "db7839a03435b47b089be154603bd292",
+            "assetName": "figure",
+            "kind": "figure",
+            "crc": 0
+        },
+        {
+            "key": "sd:art:b59556553b4c4519b2885cd72a474410.png",
+            "file": "windows/artwork-9e5455eba5d1a3830ce19dc1a740f21c.bundle",
+            "hash": "a17a39931535614e1a01491332a377fd",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 2110144062
+        },
+        {
+            "key": "art:ca2fb65e150d4760aa89ff2f07871e7e.png",
+            "file": "windows/artwork-ccd16db3d031d5a684ca858ab66ec6ff.bundle",
+            "hash": "c4532aa45d5f6dbdedbcc27c619ba75f",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 3922172438
+        },
+        {
+            "key": "figure:f548e4bacd774448a760224e17808513",
+            "file": "windows/figure-f548e4bacd774448a760224e17808513-427118799a70ae08754c163ec303b9b0.bundle",
+            "hash": "427118799a70ae08754c163ec303b9b0",
+            "assetName": "figure",
+            "kind": "figure",
+            "crc": 0
+        },
+        {
+            "key": "sd:art:ca2fb65e150d4760aa89ff2f07871e7e.png",
+            "file": "windows/artwork-8979ad023cbfefedfb9017f387219e4c.bundle",
+            "hash": "e989fadc86d374fa4167f9784c985114",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 2529543787
+        },
+        {
+            "key": "art:80212b73ba684174b7ca023af747a821.png",
+            "file": "windows/artwork-68a6910065ed268045611284daa370fd.bundle",
+            "hash": "43b326666fadd615316fc24ae818143e",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 723271544
+        },
+        {
+            "key": "figure:1fa29f292c2e433c8d34f3da85adfc3a",
+            "file": "windows/figure-1fa29f292c2e433c8d34f3da85adfc3a-d200f545964bae32770db8a1130c3a2b.bundle",
+            "hash": "d200f545964bae32770db8a1130c3a2b",
+            "assetName": "figure",
+            "kind": "figure",
+            "crc": 0
+        },
+        {
+            "key": "sd:art:80212b73ba684174b7ca023af747a821.png",
+            "file": "windows/artwork-49ce287a6cd6bdfcdb7ca1866d4238d8.bundle",
+            "hash": "e1903ad551c33ff69216ea771d553c3e",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 2413710483
+        },
+        {
+            "key": "art:12ad7c23c48a4c6f8eff751bbebc9988.png",
+            "file": "windows/artwork-96261bd798ba30563ec34748ab635c96.bundle",
+            "hash": "4c49dee4fce7afcfe8239bc1e55bab53",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 2344475650
+        },
+        {
+            "key": "figure:99a7bc22ec674762bff66026f1d68b2d",
+            "file": "windows/figure-99a7bc22ec674762bff66026f1d68b2d-f9b11b096d79bd6eddc8a34f8c0a7ea6.bundle",
+            "hash": "f9b11b096d79bd6eddc8a34f8c0a7ea6",
+            "assetName": "figure",
+            "kind": "figure",
+            "crc": 0
+        },
+        {
+            "key": "sd:art:12ad7c23c48a4c6f8eff751bbebc9988.png",
+            "file": "windows/artwork-f6d14c73dbfc1822f8d07751566b2654.bundle",
+            "hash": "77227a0ab717b6fc08a7f3dfe242f2ca",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 963195003
+        },
+        {
+            "key": "art:b6a74f119ec842728fe4da3c034f1dc0.png",
+            "file": "windows/artwork-6f8d34a9540527de06befc598c223823.bundle",
+            "hash": "d1d7a032684ecd4b2556966881f8db9b",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 1939763305
+        },
+        {
+            "key": "figure:160273b7f4c64f74b97df045be317e2b",
+            "file": "windows/figure-160273b7f4c64f74b97df045be317e2b-3751e9ee20bedbfb6a7fc97800addf3c.bundle",
+            "hash": "3751e9ee20bedbfb6a7fc97800addf3c",
+            "assetName": "figure",
+            "kind": "figure",
+            "crc": 0
+        },
+        {
+            "key": "sd:art:b6a74f119ec842728fe4da3c034f1dc0.png",
+            "file": "windows/artwork-ec5e0007f89e4ae08acb8fde4180e037.bundle",
+            "hash": "98814df9ab81bd48c6b11b1ad71ad4f3",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 2145558398
+        },
+        {
+            "key": "art:615102cdbb4f4d34b05c7e5b923b8da4.png",
+            "file": "windows/artwork-9621156aabad90c10a97c55df90cbaf6.bundle",
+            "hash": "53b58f352fba5109a4556842a3d8d8d4",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 149039316
+        },
+        {
+            "key": "figure:5c21e3acda4f466cb60aa2eae741fbc8",
+            "file": "windows/figure-5c21e3acda4f466cb60aa2eae741fbc8-14a190f3974f7681b46846375b92a514.bundle",
+            "hash": "14a190f3974f7681b46846375b92a514",
+            "assetName": "figure",
+            "kind": "figure",
+            "crc": 0
+        },
+        {
+            "key": "sd:art:615102cdbb4f4d34b05c7e5b923b8da4.png",
+            "file": "windows/artwork-e7be8a3667d96d368e3f36e226ae4e34.bundle",
+            "hash": "dcf4c6f89282671388c23ee9622fd568",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 31299766
+        },
+        {
+            "key": "art:5a025410c1584fc39162349fd1f9c3bb.png",
+            "file": "windows/artwork-78e1dff26fcca0b9eedc757f5dc39db5.bundle",
+            "hash": "ea7c646d3b230ad94c2f1a713ee0d0a1",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 2979246201
+        },
+        {
+            "key": "figure:dd2dae2e93c040cca9b218f16583b716",
+            "file": "windows/figure-dd2dae2e93c040cca9b218f16583b716-07f9c33b35749ef794ad9a8ab84b835b.bundle",
+            "hash": "07f9c33b35749ef794ad9a8ab84b835b",
+            "assetName": "figure",
+            "kind": "figure",
+            "crc": 0
+        },
+        {
+            "key": "sd:art:5a025410c1584fc39162349fd1f9c3bb.png",
+            "file": "windows/artwork-9af0112f94edb1e81a3582c9ddedac3d.bundle",
+            "hash": "46c3bf3d38ae7a29037af557504ff0d3",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 176641801
+        },
+        {
+            "key": "art:4bf077b595f44280a6076964ab4e5c62.png",
+            "file": "windows/artwork-de379b71ee0c150de100dfe0b504fdd7.bundle",
+            "hash": "ba87b48e1d4087b11bf64b80cdfdd196",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 2924771829
+        },
+        {
+            "key": "figure:d71ce21c47de464e87e6bc713437a9ad",
+            "file": "windows/figure-d71ce21c47de464e87e6bc713437a9ad-b351b3ee9ab83a05dfa13cff6e6d230f.bundle",
+            "hash": "b351b3ee9ab83a05dfa13cff6e6d230f",
+            "assetName": "figure",
+            "kind": "figure",
+            "crc": 0
+        },
+        {
+            "key": "sd:art:4bf077b595f44280a6076964ab4e5c62.png",
+            "file": "windows/artwork-1af38a92f96f8362cddd48ffadfa25ca.bundle",
+            "hash": "42c9c630756bf3ca7f1f4fc1c8b7e032",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 3377192040
+        },
+        {
+            "key": "native-art:Assets/Resources/CardArtwork/Sanji.png",
+            "file": "windows/artwork-91daba2faaba5000ca20c7e4f7b9de3a.bundle",
+            "hash": "051f510779539d32373ee923a85241a8",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 3678011167
+        },
+        {
+            "key": "native-figure:Assets/Resources/794Figure.prefab",
+            "file": "windows/figure-e906292d0cf8399f379bf177a1c31f0f.bundle",
+            "hash": "91f112182d5e54fa5b507d437377f095",
+            "assetName": "figure",
+            "kind": "figure",
+            "crc": 1121571777
+        },
+        {
+            "key": "sd:native-art:Assets/Resources/CardArtwork/Sanji.png",
+            "file": "windows/artwork-fca37a4177a5e601b07f14f43d7e048a.bundle",
+            "hash": "bc3ca8609dee9a0388a9c0bc58a722ad",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 3973045377
+        },
+        {
+            "key": "art:e54f89f20c4f41459097b5b4939fbe7b.png",
+            "file": "windows/artwork-d2b9da0f1dc282b6d6bcffa4ed6f16b6.bundle",
+            "hash": "79d2a6dd72bfc1042310c6a74bdd81ab",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 4058296262
+        },
+        {
+            "key": "figure:30bd630541194b50add9fa98a4ac0e24",
+            "file": "windows/figure-30bd630541194b50add9fa98a4ac0e24-2b880215abd8f869d9e27fbf5b5a7793.bundle",
+            "hash": "2b880215abd8f869d9e27fbf5b5a7793",
+            "assetName": "figure",
+            "kind": "figure",
+            "crc": 0
+        },
+        {
+            "key": "sd:art:e54f89f20c4f41459097b5b4939fbe7b.png",
+            "file": "windows/artwork-289d9e1efacab3e098897ef99904784c.bundle",
+            "hash": "b1d0c057e8530c11d24f04c658480919",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 722458775
+        },
+        {
+            "key": "art:10f9e85d36ce4362b498992dadf4230c.png",
+            "file": "windows/artwork-871cc963f0a051c4e544305e2eedfaf2.bundle",
+            "hash": "ce090995265aca42c1043d171db32ab4",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 3989424193
+        },
+        {
+            "key": "figure:2554d089f5004cac8b7c4b5cc192527f",
+            "file": "windows/figure-2554d089f5004cac8b7c4b5cc192527f-4e2b6c6d63a96f71c293a5e87bbb535a.bundle",
+            "hash": "4e2b6c6d63a96f71c293a5e87bbb535a",
+            "assetName": "figure",
+            "kind": "figure",
+            "crc": 0
+        },
+        {
+            "key": "sd:art:10f9e85d36ce4362b498992dadf4230c.png",
+            "file": "windows/artwork-c935be0655d5188da3fdee75018ca23a.bundle",
+            "hash": "4b5d44a857b2895b84283d9b695ea79c",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 2880165929
+        },
+        {
+            "key": "art:b951f053a32d4739915c46348b3e7013.png",
+            "file": "windows/artwork-3755a6c6daae787471ac8da66b052d9a.bundle",
+            "hash": "5abc8cc172d8fcbe5d40a5583b4e14db",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 3963173452
+        },
+        {
+            "key": "figure:5e08b27b15e2412f8d36187cd41c2da2",
+            "file": "windows/figure-5e08b27b15e2412f8d36187cd41c2da2-d79eebe70e1843965bb5536c8695aa11.bundle",
+            "hash": "d79eebe70e1843965bb5536c8695aa11",
+            "assetName": "figure",
+            "kind": "figure",
+            "crc": 0
+        },
+        {
+            "key": "sd:art:b951f053a32d4739915c46348b3e7013.png",
+            "file": "windows/artwork-3e7bab4ad67d10bcb044e747aa9b9bda.bundle",
+            "hash": "ddd06e0ea91c589e7ab897f556af8589",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 1907281696
+        },
+        {
+            "key": "art:7fc855d0a5c04e8f81ea8c6de8930b72.png",
+            "file": "windows/artwork-47c8b9bedf52b196abd9d1310430deec.bundle",
+            "hash": "62bb392f59f523a0b0631c3ff12e32bc",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 3285996801
+        },
+        {
+            "key": "figure:ab6a55f2acdb4afc8b9f7344c85057d4",
+            "file": "windows/figure-ab6a55f2acdb4afc8b9f7344c85057d4-eaa018c56f6a2668a2b000c876bdf448.bundle",
+            "hash": "eaa018c56f6a2668a2b000c876bdf448",
+            "assetName": "figure",
+            "kind": "figure",
+            "crc": 0
+        },
+        {
+            "key": "sd:art:7fc855d0a5c04e8f81ea8c6de8930b72.png",
+            "file": "windows/artwork-be73ae7da6cadd30d1c0de0a8deb285f.bundle",
+            "hash": "630cad4e7236871728cfe223099182c4",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 1022039833
+        },
+        {
+            "key": "art:32d7ecc38517462d84efef3bde9c805d.png",
+            "file": "windows/artwork-ee90534a67c2ef667d299e3281e914d2.bundle",
+            "hash": "9600e545d59a154bc1caba98b59fe83f",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 1231567709
+        },
+        {
+            "key": "figure:c9f7142c032c4edd997f68097df74352",
+            "file": "windows/figure-c9f7142c032c4edd997f68097df74352-f955bfd22a2963740a1fbd2f7ba43045.bundle",
+            "hash": "f955bfd22a2963740a1fbd2f7ba43045",
+            "assetName": "figure",
+            "kind": "figure",
+            "crc": 0
+        },
+        {
+            "key": "sd:art:32d7ecc38517462d84efef3bde9c805d.png",
+            "file": "windows/artwork-a758efb7dc85a09247c4d32be096d67a.bundle",
+            "hash": "27fd370e674efccc79d8e9f199222513",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 2154107732
+        },
+        {
+            "key": "art:118b499112164d46b895b58cfa98a23f.png",
+            "file": "windows/artwork-53922086c89e46564e8131847bf714a2.bundle",
+            "hash": "4332d5a92af1878de23c95e4cfa97b13",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 571059645
+        },
+        {
+            "key": "figure:b32e8dba5bec4c3cb0fb045ec786ad34",
+            "file": "windows/figure-b32e8dba5bec4c3cb0fb045ec786ad34-ce1254a7eda465dc04a2fb7fb3d9f97c.bundle",
+            "hash": "ce1254a7eda465dc04a2fb7fb3d9f97c",
+            "assetName": "figure",
+            "kind": "figure",
+            "crc": 0
+        },
+        {
+            "key": "sd:art:118b499112164d46b895b58cfa98a23f.png",
+            "file": "windows/artwork-57d657690f2ea577a571186904cde2f7.bundle",
+            "hash": "99845546f92718dc9d29f862a9bc419d",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 2833341348
+        },
+        {
+            "key": "art:7e86899859ea452884f98d33028bad0b.png",
+            "file": "windows/artwork-d0cccde6fb9766b834de0071629735cd.bundle",
+            "hash": "a006983ed65274181dd6e93daffabc92",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 3239782388
+        },
+        {
+            "key": "figure:d974d9c9889e4b1aa0c0cf64a23a317e",
+            "file": "windows/figure-d974d9c9889e4b1aa0c0cf64a23a317e-6b8a7d8680d212c01523ff40551eab12.bundle",
+            "hash": "6b8a7d8680d212c01523ff40551eab12",
+            "assetName": "figure",
+            "kind": "figure",
+            "crc": 0
+        },
+        {
+            "key": "sd:art:7e86899859ea452884f98d33028bad0b.png",
+            "file": "windows/artwork-22445d91ab95f226e7be1d25777df96d.bundle",
+            "hash": "4048f77064f9151107facb053e3d2836",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 2178705243
+        },
+        {
+            "key": "art:b8524abc308d446d9f32ebd2cde65410.png",
+            "file": "windows/artwork-0cc1a705c362dcf9b4c0505ab50fb1dc.bundle",
+            "hash": "7c16633fe1269f83a6578b0a4860eaa1",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 413238646
+        },
+        {
+            "key": "figure:ab562b5bb3d241f0bdd44ec38f3b6a95",
+            "file": "windows/figure-ab562b5bb3d241f0bdd44ec38f3b6a95-67dadd1be26334ce1597caace7e8ddb0.bundle",
+            "hash": "67dadd1be26334ce1597caace7e8ddb0",
+            "assetName": "figure",
+            "kind": "figure",
+            "crc": 0
+        },
+        {
+            "key": "sd:art:b8524abc308d446d9f32ebd2cde65410.png",
+            "file": "windows/artwork-ea29bd0edc884bff9f97581625c18dbd.bundle",
+            "hash": "c7ffe30ed35a5f30f3187ac23d5bbe4a",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 3812333858
+        },
+        {
+            "key": "art:652a065d1cfe464db2b7fe0ad8fb458b.png",
+            "file": "windows/artwork-ee3acccb8d2dddcd5fd8044d204f5131.bundle",
+            "hash": "978fcc249611c1518899ed26f079b42f",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 2282893422
+        },
+        {
+            "key": "figure:8fa2df1c5c484ffca74f5ee375534446",
+            "file": "windows/figure-8fa2df1c5c484ffca74f5ee375534446-ccba966c816c038a765df85a3e8021d1.bundle",
+            "hash": "ccba966c816c038a765df85a3e8021d1",
+            "assetName": "figure",
+            "kind": "figure",
+            "crc": 0
+        },
+        {
+            "key": "sd:art:652a065d1cfe464db2b7fe0ad8fb458b.png",
+            "file": "windows/artwork-d1ade78bcb42630a7d1683f6fa4dbf85.bundle",
+            "hash": "f7a0ac3f050875f88dc6246933e1d21c",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 2650679736
+        },
+        {
+            "key": "art:6f26c0f878e64f9aa4d5821fe9e38be9.png",
+            "file": "windows/artwork-b24b5f4e44dbce5becbe1623954ce907.bundle",
+            "hash": "61d0ca994388821706aefa397f7b72c2",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 3608249392
+        },
+        {
+            "key": "figure:c2915df043ef4e73a29a05a0e5ef4fd1",
+            "file": "windows/figure-c2915df043ef4e73a29a05a0e5ef4fd1-cd8533a4aeea96b0db7fa9164394f594.bundle",
+            "hash": "cd8533a4aeea96b0db7fa9164394f594",
+            "assetName": "figure",
+            "kind": "figure",
+            "crc": 0
+        },
+        {
+            "key": "sd:art:6f26c0f878e64f9aa4d5821fe9e38be9.png",
+            "file": "windows/artwork-e638e75943eac7a987c78bba240705dd.bundle",
+            "hash": "d0662b2a73d205de0d22ddd220b057cb",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 866478730
+        },
+        {
+            "key": "native-art:Assets/Resources/CardArtwork/Magic/ArmorBreak.png",
+            "file": "windows/artwork-822d58b0eb831f86c32bd0311bb86b00.bundle",
+            "hash": "65c820fa5ac52105a5d40b47e00a2a8c",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 1023765876
+        },
+        {
+            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/ArmorBreak.png",
+            "file": "windows/artwork-691ceca0f631e34252e4fb2bbca87873.bundle",
+            "hash": "24e5d13eacf542b8c1338dbeff917130",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 2425556886
+        },
+        {
+            "key": "native-art:Assets/Resources/CardArtwork/Magic/Battlefield.png",
+            "file": "windows/artwork-ab504c9ec84f336f04e77d007b4c3f93.bundle",
+            "hash": "6dfe32e2a7180e1570a1f83fc0b31da1",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 3354362630
+        },
+        {
+            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/Battlefield.png",
+            "file": "windows/artwork-b130ad74ce2d63140231c4d737c0af85.bundle",
+            "hash": "53196a7744d3036ecad9ddaa2fc10684",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 3581792062
+        },
+        {
+            "key": "native-art:Assets/Resources/CardArtwork/Magic/Corrosion.png",
+            "file": "windows/artwork-9bf97e9d373f9ef4e908942c59a7a8e8.bundle",
+            "hash": "882b34293ca06ab00277e6df7ee47bd1",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 944987953
+        },
+        {
+            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/Corrosion.png",
+            "file": "windows/artwork-3713e148a1f30d7a74ba2d52fbfea7ee.bundle",
+            "hash": "f5b1b9e6b86c74c70d6173c0ac2ec288",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 2239363374
+        },
+        {
+            "key": "native-art:Assets/Resources/CardArtwork/Magic/Efficiency.png",
+            "file": "windows/artwork-bdf6a3215026d05ec0bce55547345b2d.bundle",
+            "hash": "d6ad1786fc32a9ab21b3ba8a3c813a6f",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 2548585186
+        },
+        {
+            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/Efficiency.png",
+            "file": "windows/artwork-46ed8b8eddcd0170514657dfdcedb87a.bundle",
+            "hash": "d5d8149fbbd5b98a38d4b60acfb3c954",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 2625297730
+        },
+        {
+            "key": "art:0b70c5facf8e58a899a937b8b68b67fe.png",
+            "file": "windows/artwork-99778f692769d0b9a0dbed839f9450fa.bundle",
+            "hash": "681b0c4675670c6229fbfefdb004e2dd",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 2779887359
+        },
+        {
+            "key": "sd:art:0b70c5facf8e58a899a937b8b68b67fe.png",
+            "file": "windows/artwork-189cedde15d04f02071886895d7cf28a.bundle",
+            "hash": "cbbfa352b2a5ab8c950602270f36145b",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 332174679
+        },
+        {
+            "key": "native-art:Assets/Resources/CardArtwork/Magic/LongToll.png",
+            "file": "windows/artwork-fc4d7a8435d1ad75de1b7fefb4ae44c5.bundle",
+            "hash": "8e25206c2a99d59b9f4c1a8f5289dd9e",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 4215245838
+        },
+        {
+            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/LongToll.png",
+            "file": "windows/artwork-7e19a74adc74e35cba1804adfa1a7e38.bundle",
+            "hash": "0afe0390ef452f07b33f48dcdf2e878d",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 675557186
+        },
+        {
+            "key": "native-art:Assets/Resources/CardArtwork/Magic/ExposedCore.png",
+            "file": "windows/artwork-1a08dab8392987d5d835d2c9264b7abd.bundle",
+            "hash": "07666d15855213d22e9f162a9c226b17",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 1812643899
+        },
+        {
+            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/ExposedCore.png",
+            "file": "windows/artwork-faa40b8585520e1103d268f86908381c.bundle",
+            "hash": "197eb0c4e042e469d9e2404803ee110e",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 1598199155
+        },
+        {
+            "key": "native-art:Assets/Resources/CardArtwork/Magic/LowGravity.png",
+            "file": "windows/artwork-bc3d19fa8c77685aaa1fb6310227df37.bundle",
+            "hash": "b98c8c4e94728f464633bb0c2668d43d",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 1154657992
+        },
+        {
+            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/LowGravity.png",
+            "file": "windows/artwork-3072842904b044a257fe4b38a5fac7f9.bundle",
+            "hash": "7b32d02b2df8cff732962a19cf565546",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 1944562957
+        },
+        {
+            "key": "native-art:Assets/Resources/CardArtwork/Magic/ManaStorm.png",
+            "file": "windows/artwork-688c278f94a9243b6edd7ac0f4e2716a.bundle",
+            "hash": "63974d34462e81add9c5edfb8dc83a76",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 804965913
+        },
+        {
+            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/ManaStorm.png",
+            "file": "windows/artwork-4a0dd1bce74941738a05e1e74a0b7fc0.bundle",
+            "hash": "ca42e88af9927cdd4a36ee7394329876",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 3575374287
+        },
+        {
+            "key": "native-art:Assets/Resources/CardArtwork/Magic/ManaToll.png",
+            "file": "windows/artwork-8b3a6a954f9fb95c9383d1368d5f5344.bundle",
+            "hash": "bfa83d156a15eaf5c9a07f10363332c3",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 3757172951
+        },
+        {
+            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/ManaToll.png",
+            "file": "windows/artwork-38aa55d75b5d84a56caca2fd8899d661.bundle",
+            "hash": "2a6c6f733849facf942f488afd5fd2ab",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 3855901880
+        },
+        {
+            "key": "native-art:Assets/Resources/CardArtwork/Magic/Overdrive.png",
+            "file": "windows/artwork-4a1162ec454af342b186036477e32423.bundle",
+            "hash": "ef1b81b40492f0ddd67c7809eb472098",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 3930263187
+        },
+        {
+            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/Overdrive.png",
+            "file": "windows/artwork-8f6b8a342ce7d6afc7c5a9115f1b2a12.bundle",
+            "hash": "d9f722f64c6046b9b85018a0366acf04",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 2562414872
+        },
+        {
+            "key": "art:d8f93426d72b5503b4a92a31a2634c43.png",
+            "file": "windows/artwork-7dd378cfca9eb39134b9ed132a3f5d32.bundle",
+            "hash": "61c6034bf491d7c24c82bcf959e2f4cb",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 4149974922
+        },
+        {
+            "key": "sd:art:d8f93426d72b5503b4a92a31a2634c43.png",
+            "file": "windows/artwork-213854e24a42a7fd8f2f0c11d72296e1.bundle",
+            "hash": "f5a874b14c3f87b06f8f0a5f8984fd97",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 2237648976
+        },
+        {
+            "key": "art:37a1f487f6b45435b77e19a214266531.png",
+            "file": "windows/artwork-863ea5a6d0f8d4dabc566ef0d5a2dd2d.bundle",
+            "hash": "6d56b3596ed09a4d30108843755dbc05",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 1394568311
+        },
+        {
+            "key": "sd:art:37a1f487f6b45435b77e19a214266531.png",
+            "file": "windows/artwork-3b69126f7f21e0d630e922dfbfdc5669.bundle",
+            "hash": "712cc6016fa1d01427973746539f6e18",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 78668054
+        },
+        {
+            "key": "art:2a71ffcfe26757d9b4aab80bb0bd0a86.png",
+            "file": "windows/artwork-5bf3fb91e1cd94daa5f723b68186118b.bundle",
+            "hash": "569a16ee8ba7bfdc5ff6fa12112da261",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 193473189
+        },
+        {
+            "key": "sd:art:2a71ffcfe26757d9b4aab80bb0bd0a86.png",
+            "file": "windows/artwork-f50314e005918cb6801d01eb3e72104f.bundle",
+            "hash": "9fe883b3f5e02a5d221cc24a062bb568",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 1555086846
+        },
+        {
+            "key": "native-art:Assets/Resources/CardArtwork/Magic/Surge.png",
+            "file": "windows/artwork-b875ba2771d3d91f52cec1c5d7cac431.bundle",
+            "hash": "f42c9be95b820f9fd9440e35c4eb9132",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 970068737
+        },
+        {
+            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/Surge.png",
+            "file": "windows/artwork-e36e4bdf17422db54dba42e8c7e460a8.bundle",
+            "hash": "11b6515a7eba9f6ec11dd984ad299da5",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 2936900471
+        },
+        {
+            "key": "art:cb9f5fdb94e150d6a470886cdef31199.png",
+            "file": "windows/artwork-fd62f3848bbb4e7c7fb96aa3615eb37f.bundle",
+            "hash": "986554491a292bcbe5e1647f45955606",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 1964912852
+        },
+        {
+            "key": "sd:art:cb9f5fdb94e150d6a470886cdef31199.png",
+            "file": "windows/artwork-35bf07fad5913819ea35f3dfcb8cd5d3.bundle",
+            "hash": "bc03464126747dbab3474d76711fb929",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 2871058344
+        },
+        {
+            "key": "art:7690b0debbac5b029d712f6f77a78ee9.png",
+            "file": "windows/artwork-2bd818d4904e51d488f0280688a9dc6c.bundle",
+            "hash": "4222548d0cc867219485f6bfb5ed83af",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 790175031
+        },
+        {
+            "key": "sd:art:7690b0debbac5b029d712f6f77a78ee9.png",
+            "file": "windows/artwork-28f6fa7278895e9bc550359d56e26af5.bundle",
+            "hash": "28362ae07f6b9ea39f3afb159653f2ea",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 1193327730
+        },
+        {
+            "key": "native-art:Assets/Resources/CardArtwork/Magic/Shockwave.png",
+            "file": "windows/artwork-8528ccaef370e5a69c96f3f3c726be39.bundle",
+            "hash": "e9d1a69deac627e5d2752287cfbfbcd0",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 1058492436
+        },
+        {
+            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/Shockwave.png",
+            "file": "windows/artwork-f2be931c40ebdb6004923ecd2ce595a2.bundle",
+            "hash": "0c2cb09ecdf31abe327e43deef931f1c",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 148987682
+        },
+        {
+            "key": "native-art:Assets/Resources/CardArtwork/Magic/Scout.png",
+            "file": "windows/artwork-a634d5d7d7cb3ab0374f3d2cd0369652.bundle",
+            "hash": "d223606efcbb61a9db48dada9e2dc139",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 420907642
+        },
+        {
+            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/Scout.png",
+            "file": "windows/artwork-5eff6f40ef20bd306d29de7e2a0e77b0.bundle",
+            "hash": "67f6c5f82397d7a49158bca1a74773ad",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 2376962365
+        },
+        {
+            "key": "art:e2410a9ea1ec5bbb95c4ab88d9924fa6.png",
+            "file": "windows/artwork-1b228c60091f198530f9aa5bfbe37315.bundle",
+            "hash": "37bb570e2def19d979ba1c00ec751284",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 1460423075
+        },
+        {
+            "key": "sd:art:e2410a9ea1ec5bbb95c4ab88d9924fa6.png",
+            "file": "windows/artwork-1bc286d8b16b9403992400685dc70cde.bundle",
+            "hash": "2a4e93c0c4606cb9b2e1e2013e6d11ec",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 2408197636
+        },
+        {
+            "key": "art:b044da5f183f5f909bec749ac88bd8b5.png",
+            "file": "windows/artwork-1b47cee32564fbeef39e6e75341dc150.bundle",
+            "hash": "8c51c30c5c1839b6c563afac3c459927",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 2268121304
+        },
+        {
+            "key": "sd:art:b044da5f183f5f909bec749ac88bd8b5.png",
+            "file": "windows/artwork-68628fb6e80ca9db5c8696cb256dd0a4.bundle",
+            "hash": "582a27bc606201188d00ef62b4d712f9",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 803338118
+        },
+        {
+            "key": "art:7657b3086a3c55baa050f2d75b5c66de.png",
+            "file": "windows/artwork-df933ffdc80292368fc35ba37cb5bf0e.bundle",
+            "hash": "dcb697fc95a37a7afef0c00d03987e85",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 2819618115
+        },
+        {
+            "key": "sd:art:7657b3086a3c55baa050f2d75b5c66de.png",
+            "file": "windows/artwork-532871f7aa5de37b43425e6c170e9413.bundle",
+            "hash": "9007773b047ed13a99fa843808414ccc",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 2589266741
+        },
+        {
+            "key": "native-art:Assets/Resources/CardArtwork/Magic/Resupply.png",
+            "file": "windows/artwork-7564f85779bf048b15635d0b78b81dda.bundle",
+            "hash": "024c444644790505cd376a426755e754",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 159896216
+        },
+        {
+            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/Resupply.png",
+            "file": "windows/artwork-0f59e80e9621b25ff20f99114411041d.bundle",
+            "hash": "5d5a8c19052465af579c596eac7c0a63",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 3415366485
+        },
+        {
+            "key": "native-art:Assets/Resources/CardArtwork/Magic/RepairWave.png",
+            "file": "windows/artwork-9740f4d6929de96f7aaad098be1c5771.bundle",
+            "hash": "17d95688d0854a5c7be3843237df3a66",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 3343945648
+        },
+        {
+            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/RepairWave.png",
+            "file": "windows/artwork-2f0b92ed3fb2d6c9c5ecd92e12739fa1.bundle",
+            "hash": "ded376ab61f02f7254773ee5a312488d",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 3930994358
+        },
+        {
+            "key": "native-art:Assets/Resources/CardArtwork/Magic/Reload.png",
+            "file": "windows/artwork-b720d04312035fadef954be7ad2014c6.bundle",
+            "hash": "6f40471379b46502ad71acfacd0fc9f9",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 1917344736
+        },
+        {
+            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/Reload.png",
+            "file": "windows/artwork-1256430bae03a22be8a228413b7bd663.bundle",
+            "hash": "f82f76e332f23882c0e0d7f4754a9845",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 1216979314
+        },
+        {
+            "key": "native-art:Assets/Resources/CardArtwork/Magic/Recharge.png",
+            "file": "windows/artwork-2285453573ffb986099093b49d25345a.bundle",
+            "hash": "c065f19f9584a92e3309342559c50434",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 2921608269
+        },
+        {
+            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/Recharge.png",
+            "file": "windows/artwork-19daddf573e1bbc73e9bbdb5bf649c1b.bundle",
+            "hash": "df31964a29221befacdee3c164614e0d",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 2017301292
+        },
+        {
+            "key": "art:999fbf249e505170beffc7f5d5ca44ef.png",
+            "file": "windows/artwork-7849f3b84f812659b0fd0af19cc54bf4.bundle",
+            "hash": "9710e0f5294123eaad005049236bdf40",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 2142094527
+        },
+        {
+            "key": "sd:art:999fbf249e505170beffc7f5d5ca44ef.png",
+            "file": "windows/artwork-017fa1ab61e1a6f9c26a5de9a1a901fd.bundle",
+            "hash": "84b65fdd66a1c3b53abf3d4e09901bd2",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 1287541233
+        },
+        {
+            "key": "art:810fb107fe5f537c9e276ee094c1958b.png",
+            "file": "windows/artwork-2fc2a0be96be84afaf44c2c6c4ef97cf.bundle",
+            "hash": "c7a0cdd19a0fea9a1cd91a435253e842",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 1808391917
+        },
+        {
+            "key": "sd:art:810fb107fe5f537c9e276ee094c1958b.png",
+            "file": "windows/artwork-1caf54fd4c02c9b9281d4613647f74c5.bundle",
+            "hash": "eed787e83f62ced55012b4ee2aeed788",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 2521178251
+        },
+        {
+            "key": "art:aed27b79f6d353f5b9d90c7bc2f9035f.png",
+            "file": "windows/artwork-452d6e959d84618fc99f307105292972.bundle",
+            "hash": "c5539d9639a7c005c6f87fb4dbb06f36",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 2439155925
+        },
+        {
+            "key": "sd:art:aed27b79f6d353f5b9d90c7bc2f9035f.png",
+            "file": "windows/artwork-a1770eaa9406e959bfa29a7037439b12.bundle",
+            "hash": "cce9a6f4762659bcdfd0f996a15f03fe",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 3287851818
+        },
+        {
+            "key": "native-art:Assets/Resources/CardArtwork/Magic/PrecisionShot.png",
+            "file": "windows/artwork-2bc8242d7d479dea1010c5ea5385cb8f.bundle",
+            "hash": "f51cde542bbe5548d8a89b21e14d5b2b",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 4230276903
+        },
+        {
+            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/PrecisionShot.png",
+            "file": "windows/artwork-1fa7c59f5acf2334454a7ae9aa1f714f.bundle",
+            "hash": "7be66c7878d74771803551cd1610290d",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 3609239084
+        },
+        {
+            "key": "native-art:Assets/Resources/CardArtwork/Magic/PiercingShot.png",
+            "file": "windows/artwork-db2fa796a8b1df3d17ade5784cc07ed1.bundle",
+            "hash": "d37f1ebf03c9168e800c459180f1ce06",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 1317916289
+        },
+        {
+            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/PiercingShot.png",
+            "file": "windows/artwork-39c433018e5af55020bc5145ccccc300.bundle",
+            "hash": "57fb1e0ab7f23874dc4f8bd0fcdaa4e4",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 817594430
+        },
+        {
+            "key": "art:f1eb0ce912b0506cbd0afd082acb2243.png",
+            "file": "windows/artwork-23dd4758f0d217b5bc5c8b72d57a70fc.bundle",
+            "hash": "07826541c3d71e7342bb24bb1f486502",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 3449737424
+        },
+        {
+            "key": "sd:art:f1eb0ce912b0506cbd0afd082acb2243.png",
+            "file": "windows/artwork-daca0d921767dfca2342e1e76b2349b3.bundle",
+            "hash": "84370f8284d7742e10069459bccb5cc6",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 2638786723
+        },
+        {
+            "key": "art:99ce24a286e156899f8a46c97864f00d.png",
+            "file": "windows/artwork-0385325b2c869ed3a0b0593efa4c9bbe.bundle",
+            "hash": "9798cdb90186670126f4fa21851a600e",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 3251553070
+        },
+        {
+            "key": "sd:art:99ce24a286e156899f8a46c97864f00d.png",
+            "file": "windows/artwork-b9324174fded8cc7401d0d944a7fab5e.bundle",
+            "hash": "b4d653d1f6eec57ac45b5f34a499c9d8",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 1881094197
+        },
+        {
+            "key": "art:884127865eee5f818f7b6b5f9ad9064f.png",
+            "file": "windows/artwork-41374ce2707b098d9928410c410f9fd6.bundle",
+            "hash": "398c841de005c4eb6a8e849cb76ace50",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 1504854064
+        },
+        {
+            "key": "sd:art:884127865eee5f818f7b6b5f9ad9064f.png",
+            "file": "windows/artwork-170c8473641cf09d5ac5a540b00862c5.bundle",
+            "hash": "6316ebe0e60a2a22db60c3d7671d7933",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 2307679766
+        },
+        {
+            "key": "art:0b18127ddccc546cb330c13b39973ed0.png",
+            "file": "windows/artwork-d864ae59a7f3fc3e297c7a0c2f32d47d.bundle",
+            "hash": "28ee018c739668298a6a3d64d30d0bef",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 2408084353
+        },
+        {
+            "key": "sd:art:0b18127ddccc546cb330c13b39973ed0.png",
+            "file": "windows/artwork-43a5b7f281ae740b1209409f7e4f7dc0.bundle",
+            "hash": "511be342165b48aa8ab08c73c8fe859d",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 4092728080
+        },
+        {
+            "key": "art:2dc52a00a5e15a87bad13db97a34afea.png",
+            "file": "windows/artwork-4d5320e692965769b711c6473b4eecb1.bundle",
+            "hash": "1197f6f2f77cbf8ce89e1bff5a436952",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 3732926951
+        },
+        {
+            "key": "sd:art:2dc52a00a5e15a87bad13db97a34afea.png",
+            "file": "windows/artwork-0d61ed447fa0cae27c7460cd1da66401.bundle",
+            "hash": "72d08082a1e2d7c1eea8b49f02969ed0",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 3876305428
+        },
+        {
+            "key": "art:0a956bf673625fb3a88b474dbfa08569.png",
+            "file": "windows/artwork-3845f6a271d26892997388853649cbd5.bundle",
+            "hash": "9dd80feae93a38c713fa31b84fae6c2a",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 2048065735
+        },
+        {
+            "key": "sd:art:0a956bf673625fb3a88b474dbfa08569.png",
+            "file": "windows/artwork-e901ed86791934ebb774dbc93077a974.bundle",
+            "hash": "dca7b1e450b5a9adb183321c04a18157",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 3970480672
+        },
+        {
+            "key": "native-art:Assets/Resources/CardArtwork/Magic/FieldRepair.png",
+            "file": "windows/artwork-133dba8cefb2a4cb062eb76927b0f062.bundle",
+            "hash": "78b80663d8b2752e9386a9b3ee92eaa0",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 936563562
+        },
+        {
+            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/FieldRepair.png",
+            "file": "windows/artwork-753c113ad09cf0c7e9ce4d9762862813.bundle",
+            "hash": "716326763023a346b2f88a0e9bd90fa2",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 4034720753
+        },
+        {
+            "key": "native-art:Assets/Resources/CardArtwork/Magic/Dispel.png",
+            "file": "windows/artwork-28af62bf360d5b565355b67d12e5608b.bundle",
+            "hash": "34597e4df1f2b69a922ed3009d9b5029",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 1554985376
+        },
+        {
+            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/Dispel.png",
+            "file": "windows/artwork-2456516f05ce358ce2e67810667b732e.bundle",
+            "hash": "89920ff72d6f6f27353cca3985f1aec2",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 3418244880
+        },
+        {
+            "key": "native-art:Assets/Resources/CardArtwork/Magic/DisableAll.png",
+            "file": "windows/artwork-d39b041ee71f6365f1a40f13f1d572fc.bundle",
+            "hash": "d7b9ca569fa95d628bc25f3d7db52af0",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 1923082642
+        },
+        {
+            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/DisableAll.png",
+            "file": "windows/artwork-7720fc1a29079e76df6286b70749a810.bundle",
+            "hash": "aa2b3e10440dafea01b2c832196782ad",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 2596449430
+        },
+        {
+            "key": "native-art:Assets/Resources/CardArtwork/Magic/Disable.png",
+            "file": "windows/artwork-da6cfae205585ca1cbb3bf9867daaf38.bundle",
+            "hash": "d4f603e1decd126f10a84d83cd0c2c04",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 3497655768
+        },
+        {
+            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/Disable.png",
+            "file": "windows/artwork-20ab82ef4cb7ebd7a51e91cc3777f6de.bundle",
+            "hash": "e8b32e09e2dcf76d2d08a10c9a3fa467",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 1553786708
+        },
+        {
+            "key": "art:98b65b88f9f05a3cb6495301a318caa0.png",
+            "file": "windows/artwork-0a102ead0f952b322992fa9588f87f28.bundle",
+            "hash": "497de8b7729a3985ab0d8e4b8b4fb3df",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 165688123
+        },
+        {
+            "key": "sd:art:98b65b88f9f05a3cb6495301a318caa0.png",
+            "file": "windows/artwork-df649ef7ea23e84cf230cfc8f803a04f.bundle",
+            "hash": "f5ed53cdab049bafd1569cad733866db",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 2284638911
+        },
+        {
+            "key": "art:ebcd0cd783545ff2a7869c1e1beacaa3.png",
+            "file": "windows/artwork-0c60dbdf8ab8aaae5b51110ce6052c1f.bundle",
+            "hash": "6a52f713cd0adf8097177d10c54c61dc",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 4193948253
+        },
+        {
+            "key": "sd:art:ebcd0cd783545ff2a7869c1e1beacaa3.png",
+            "file": "windows/artwork-7133e0f43b2dde7a8780efd2b12394ac.bundle",
+            "hash": "eae76fc7d565f49723972132311cb80f",
+            "assetName": "artwork",
+            "kind": "artwork",
+            "crc": 395962896
+        }
+    ],
+    "cards": [
+        {
+            "id": "template:Monster I",
+            "artwork": "art:aab4d11b87154cf4ae8a2adfb08e66ae.png",
+            "artworkSd": "sd:art:aab4d11b87154cf4ae8a2adfb08e66ae.png",
+            "figure": "figure:f7aeff98cd134c89b844006e3ac4e08a"
+        },
+        {
+            "id": "template:Monster G",
+            "artwork": "art:fa83d0fe83f14b60bf62c3f4a6b65225.png",
+            "artworkSd": "sd:art:fa83d0fe83f14b60bf62c3f4a6b65225.png",
+            "figure": "figure:f10478e296d949f1987b398954da1d5d"
+        },
+        {
+            "id": "template:Monster A",
+            "artwork": "art:8e1fbaa55ce64a76a042006c89c26f7f.png",
+            "artworkSd": "sd:art:8e1fbaa55ce64a76a042006c89c26f7f.png",
+            "figure": "figure:0b16af09d4734fe0b1c583a7bfd9a829"
+        },
+        {
+            "id": "template:Monster C",
+            "artwork": "art:79b851f6d9f9447a9fc1b5a8c1f5c650.png",
+            "artworkSd": "sd:art:79b851f6d9f9447a9fc1b5a8c1f5c650.png",
+            "figure": "figure:dba582c8ab6b4fda93027f0dc8020775"
+        },
+        {
+            "id": "custom:bf5a9e2bc16c5ea28b8c70f92fb78073",
+            "artwork": "art:90c5ddb2d18f4118b51ad4a6a4eff4e5.png",
+            "artworkSd": "sd:art:90c5ddb2d18f4118b51ad4a6a4eff4e5.png",
+            "figure": "figure:9a9c9be3484f455f9f738d6e74590a8b"
+        },
+        {
+            "id": "custom:f60709017e935da6a0003d19afea8a07",
+            "artwork": "art:8896b8c24d134e6d8efcfeca6015092e.png",
+            "artworkSd": "sd:art:8896b8c24d134e6d8efcfeca6015092e.png",
+            "figure": "figure:3de3407eb5114856b28ccadbb80dee1b"
+        },
+        {
+            "id": "custom:d52d5cd9f48e55229837ee52a746d4bc",
+            "artwork": "art:eb4567ff413945e681c78f8a2647923b.png",
+            "artworkSd": "sd:art:eb4567ff413945e681c78f8a2647923b.png",
+            "figure": "figure:b919346042d34a79bee02b1e906bf19c"
+        },
+        {
+            "id": "custom:9cb4b6dfba4256c0bc2058c5446e081d",
+            "artwork": "art:fe4abda1cc894ff49c4e4f33fb77b1e9.png",
+            "artworkSd": "sd:art:fe4abda1cc894ff49c4e4f33fb77b1e9.png",
+            "figure": "figure:5e0c3818d762417d8c9b56e2d25d09b6"
+        },
+        {
+            "id": "template:Monster E",
+            "artwork": "art:519fcc13716a427fa885dd08ebf87ee6.png",
+            "artworkSd": "sd:art:519fcc13716a427fa885dd08ebf87ee6.png",
+            "figure": "figure:76d180c179804fe1ac3c0de5404c541f"
+        },
+        {
+            "id": "custom:da2d41f86f1f5172a20fae61db75668b",
+            "artwork": "art:ec61aca106ff449c9afd79fb773b5460.png",
+            "artworkSd": "sd:art:ec61aca106ff449c9afd79fb773b5460.png",
+            "figure": "figure:3f9c4879f384460da57fdac3b56a7422"
+        },
+        {
+            "id": "custom:68d58548704c5c99aec4611ec830e2f1",
+            "artwork": "art:287ae274f6ca4443800339eec95b79c4.png",
+            "artworkSd": "sd:art:287ae274f6ca4443800339eec95b79c4.png",
+            "figure": "figure:84a918630c7647b7a9f977224b137299"
+        },
+        {
+            "id": "custom:5b1fbe751f6d53f48d5c25d274234dca",
+            "artwork": "art:4cfd7e6da7e14998a2c2a707eb0411d2.png",
+            "artworkSd": "sd:art:4cfd7e6da7e14998a2c2a707eb0411d2.png",
+            "figure": "figure:ae63187352d349ac89b89f570330304a"
+        },
+        {
+            "id": "custom:c5b45f8e19f75c88bfcfdbb1088aacc5",
+            "artwork": "art:aabfdaa0dd4540739288ac1378cba5e7.png",
+            "artworkSd": "sd:art:aabfdaa0dd4540739288ac1378cba5e7.png",
+            "figure": "figure:ce50f342ef3e4e2285ac03d62e2a8dca"
+        },
+        {
+            "id": "template:Monster J",
+            "artwork": "art:bd6af5cd07dd4380b16ed426eaf8b16c.png",
+            "artworkSd": "sd:art:bd6af5cd07dd4380b16ed426eaf8b16c.png",
+            "figure": "figure:749423f016484ec8b18e83585ae666e6"
+        },
+        {
+            "id": "template:Monster B",
+            "artwork": "art:22b3a4df0f9e4403a75bd174632d196c.png",
+            "artworkSd": "sd:art:22b3a4df0f9e4403a75bd174632d196c.png",
+            "figure": "figure:6025fa8524474782b9b30f1724af9784"
+        },
+        {
+            "id": "template:Monster D",
+            "artwork": "art:32b65af5e98c4ce789101aca223aab3c.png",
+            "artworkSd": "sd:art:32b65af5e98c4ce789101aca223aab3c.png",
+            "figure": "figure:a19b8d0623834e46bbea3fbfd7f27978"
+        },
+        {
+            "id": "custom:afa1915c593d5489aca1ccd4e52e2403",
+            "artwork": "art:c639a7aa48c84d7c886d8a74299d05a0.png",
+            "artworkSd": "sd:art:c639a7aa48c84d7c886d8a74299d05a0.png",
+            "figure": "figure:ddc8a1838bbd48a39496ad0591dc1ad1"
+        },
+        {
+            "id": "custom:7ada048f12d25f2f94836c5c544c536b",
+            "artwork": "art:5fbbc30e79bb43b3aa519e32f172a348.png",
+            "artworkSd": "sd:art:5fbbc30e79bb43b3aa519e32f172a348.png",
+            "figure": "figure:55cd1cdc70e146a480028add49e14974"
+        },
+        {
+            "id": "custom:047b24d663ce54ada016c83f4ffb3e2d",
+            "artwork": "art:e247ee8ad68245158e65dcd321c45188.png",
+            "artworkSd": "sd:art:e247ee8ad68245158e65dcd321c45188.png",
+            "figure": "figure:ca70d82c88bc4370a4c33ee89c1fd8bf"
+        },
+        {
+            "id": "template:Monster H",
+            "artwork": "art:56360fbb978f4383a4940c198c48e930.png",
+            "artworkSd": "sd:art:56360fbb978f4383a4940c198c48e930.png",
+            "figure": "figure:e1e45f88a9c0461a9335bd6f46eab730"
+        },
+        {
+            "id": "custom:d401ad88d0005385a39f4001c55263fa",
+            "artwork": "art:16888b66f031457991db9d92838dd420.png",
+            "artworkSd": "sd:art:16888b66f031457991db9d92838dd420.png",
+            "figure": "figure:ec255a06a7d64f88b712cec7aa31c449"
+        },
+        {
+            "id": "custom:c306b7746b795347a3b296e11794f48d",
+            "artwork": "art:4facb582cecf4688b4380bb6c0abf47e.png",
+            "artworkSd": "sd:art:4facb582cecf4688b4380bb6c0abf47e.png",
+            "figure": "figure:4ff028b9cd42491a9f9612172c19746c"
+        },
+        {
+            "id": "custom:f6c59902084054359e49188c5dde795c",
+            "artwork": "art:ec1d03c981a94bd9a2088b547e98cd50.png",
+            "artworkSd": "sd:art:ec1d03c981a94bd9a2088b547e98cd50.png",
+            "figure": "figure:66a1b8f8d1344950a02bc4541fbd4226"
+        },
+        {
+            "id": "custom:15b4fd9515015015b87eb0a4b2bfbe6f",
+            "artwork": "art:259989f8bdb94ea69c41c0d45e377797.png",
+            "artworkSd": "sd:art:259989f8bdb94ea69c41c0d45e377797.png",
+            "figure": "figure:8f8ed5d5afde4eb5b0d69c7aba84ed54"
+        },
+        {
+            "id": "custom:f1af0ba8e31c5f29bd00b145979e1d71",
+            "artwork": "art:5345a24545d24102b314e0ca79f95bf7.png",
+            "artworkSd": "sd:art:5345a24545d24102b314e0ca79f95bf7.png",
+            "figure": "figure:df898ff6c1554eee9b4ec29b5b6fca62"
+        },
+        {
+            "id": "custom:a3e81c851eb35d768a81cd6f9922bb47",
+            "artwork": "art:16f09a41029b46b3a99c2e2901e02a17.png",
+            "artworkSd": "sd:art:16f09a41029b46b3a99c2e2901e02a17.png",
+            "figure": "figure:e2bad960f1b34b61a4bc00f3362b67fc"
+        },
+        {
+            "id": "template:Monster L",
+            "artwork": "art:b59556553b4c4519b2885cd72a474410.png",
+            "artworkSd": "sd:art:b59556553b4c4519b2885cd72a474410.png",
+            "figure": "figure:0b047b648bff469bb2847405e76b4510"
+        },
+        {
+            "id": "template:Monster F",
+            "artwork": "art:ca2fb65e150d4760aa89ff2f07871e7e.png",
+            "artworkSd": "sd:art:ca2fb65e150d4760aa89ff2f07871e7e.png",
+            "figure": "figure:f548e4bacd774448a760224e17808513"
+        },
+        {
+            "id": "custom:9a15e9f996c05a229094631007dbd6f4",
+            "artwork": "art:80212b73ba684174b7ca023af747a821.png",
+            "artworkSd": "sd:art:80212b73ba684174b7ca023af747a821.png",
+            "figure": "figure:1fa29f292c2e433c8d34f3da85adfc3a"
+        },
+        {
+            "id": "template:Monster P",
+            "artwork": "art:12ad7c23c48a4c6f8eff751bbebc9988.png",
+            "artworkSd": "sd:art:12ad7c23c48a4c6f8eff751bbebc9988.png",
+            "figure": "figure:99a7bc22ec674762bff66026f1d68b2d"
+        },
+        {
+            "id": "custom:2c65ca6fad4a5d70bf472f276e2d60e5",
+            "artwork": "art:b6a74f119ec842728fe4da3c034f1dc0.png",
+            "artworkSd": "sd:art:b6a74f119ec842728fe4da3c034f1dc0.png",
+            "figure": "figure:160273b7f4c64f74b97df045be317e2b"
+        },
+        {
+            "id": "template:Monster N",
+            "artwork": "art:615102cdbb4f4d34b05c7e5b923b8da4.png",
+            "artworkSd": "sd:art:615102cdbb4f4d34b05c7e5b923b8da4.png",
+            "figure": "figure:5c21e3acda4f466cb60aa2eae741fbc8"
+        },
+        {
+            "id": "custom:bd730599aaa441278238a472f84fd74f",
+            "artwork": "art:5a025410c1584fc39162349fd1f9c3bb.png",
+            "artworkSd": "sd:art:5a025410c1584fc39162349fd1f9c3bb.png",
+            "figure": "figure:dd2dae2e93c040cca9b218f16583b716"
+        },
+        {
+            "id": "template:Monster O",
+            "artwork": "art:4bf077b595f44280a6076964ab4e5c62.png",
+            "artworkSd": "sd:art:4bf077b595f44280a6076964ab4e5c62.png",
+            "figure": "figure:d71ce21c47de464e87e6bc713437a9ad"
+        },
+        {
+            "id": "template:Monster S",
+            "artwork": "native-art:Assets/Resources/CardArtwork/Sanji.png",
+            "artworkSd": "sd:native-art:Assets/Resources/CardArtwork/Sanji.png",
+            "figure": "native-figure:Assets/Resources/794Figure.prefab"
+        },
+        {
+            "id": "custom:092cdc9c22f25918a9fb5d211722d84f",
+            "artwork": "art:e54f89f20c4f41459097b5b4939fbe7b.png",
+            "artworkSd": "sd:art:e54f89f20c4f41459097b5b4939fbe7b.png",
+            "figure": "figure:30bd630541194b50add9fa98a4ac0e24"
+        },
+        {
+            "id": "custom:ead2651820b85a2094084327a97434aa",
+            "artwork": "art:10f9e85d36ce4362b498992dadf4230c.png",
+            "artworkSd": "sd:art:10f9e85d36ce4362b498992dadf4230c.png",
+            "figure": "figure:2554d089f5004cac8b7c4b5cc192527f"
+        },
+        {
+            "id": "custom:6c35fa8a36ba548985e2d39efe603f4d",
+            "artwork": "art:b951f053a32d4739915c46348b3e7013.png",
+            "artworkSd": "sd:art:b951f053a32d4739915c46348b3e7013.png",
+            "figure": "figure:5e08b27b15e2412f8d36187cd41c2da2"
+        },
+        {
+            "id": "template:Monster R",
+            "artwork": "art:7fc855d0a5c04e8f81ea8c6de8930b72.png",
+            "artworkSd": "sd:art:7fc855d0a5c04e8f81ea8c6de8930b72.png",
+            "figure": "figure:ab6a55f2acdb4afc8b9f7344c85057d4"
+        },
+        {
+            "id": "template:Monster T",
+            "artwork": "art:32d7ecc38517462d84efef3bde9c805d.png",
+            "artworkSd": "sd:art:32d7ecc38517462d84efef3bde9c805d.png",
+            "figure": "figure:c9f7142c032c4edd997f68097df74352"
+        },
+        {
+            "id": "custom:8ecd44e2f73c5914a41471eeed5b7ded",
+            "artwork": "art:118b499112164d46b895b58cfa98a23f.png",
+            "artworkSd": "sd:art:118b499112164d46b895b58cfa98a23f.png",
+            "figure": "figure:b32e8dba5bec4c3cb0fb045ec786ad34"
+        },
+        {
+            "id": "template:Monster M",
+            "artwork": "art:7e86899859ea452884f98d33028bad0b.png",
+            "artworkSd": "sd:art:7e86899859ea452884f98d33028bad0b.png",
+            "figure": "figure:d974d9c9889e4b1aa0c0cf64a23a317e"
+        },
+        {
+            "id": "custom:5625324dbdf95445a9ba0d22775ef9e2",
+            "artwork": "art:b8524abc308d446d9f32ebd2cde65410.png",
+            "artworkSd": "sd:art:b8524abc308d446d9f32ebd2cde65410.png",
+            "figure": "figure:ab562b5bb3d241f0bdd44ec38f3b6a95"
+        },
+        {
+            "id": "template:Monster K",
+            "artwork": "art:652a065d1cfe464db2b7fe0ad8fb458b.png",
+            "artworkSd": "sd:art:652a065d1cfe464db2b7fe0ad8fb458b.png",
+            "figure": "figure:8fa2df1c5c484ffca74f5ee375534446"
+        },
+        {
+            "id": "template:Monster Q",
+            "artwork": "art:6f26c0f878e64f9aa4d5821fe9e38be9.png",
+            "artworkSd": "sd:art:6f26c0f878e64f9aa4d5821fe9e38be9.png",
+            "figure": "figure:c2915df043ef4e73a29a05a0e5ef4fd1"
+        },
+        {
+            "id": "template:Armor Break",
+            "artwork": "native-art:Assets/Resources/CardArtwork/Magic/ArmorBreak.png",
+            "artworkSd": "sd:native-art:Assets/Resources/CardArtwork/Magic/ArmorBreak.png",
+            "figure": ""
+        },
+        {
+            "id": "template:Battlefield",
+            "artwork": "native-art:Assets/Resources/CardArtwork/Magic/Battlefield.png",
+            "artworkSd": "sd:native-art:Assets/Resources/CardArtwork/Magic/Battlefield.png",
+            "figure": ""
+        },
+        {
+            "id": "template:Corrosion",
+            "artwork": "native-art:Assets/Resources/CardArtwork/Magic/Corrosion.png",
+            "artworkSd": "sd:native-art:Assets/Resources/CardArtwork/Magic/Corrosion.png",
+            "figure": ""
+        },
+        {
+            "id": "template:Efficiency",
+            "artwork": "native-art:Assets/Resources/CardArtwork/Magic/Efficiency.png",
+            "artworkSd": "sd:native-art:Assets/Resources/CardArtwork/Magic/Efficiency.png",
+            "figure": ""
+        },
+        {
+            "id": "custom:0b70c5facf8e58a899a937b8b68b67fe",
+            "artwork": "art:0b70c5facf8e58a899a937b8b68b67fe.png",
+            "artworkSd": "sd:art:0b70c5facf8e58a899a937b8b68b67fe.png",
+            "figure": ""
+        },
+        {
+            "id": "template:Long Toll",
+            "artwork": "native-art:Assets/Resources/CardArtwork/Magic/LongToll.png",
+            "artworkSd": "sd:native-art:Assets/Resources/CardArtwork/Magic/LongToll.png",
+            "figure": ""
+        },
+        {
+            "id": "template:Exposed Core",
+            "artwork": "native-art:Assets/Resources/CardArtwork/Magic/ExposedCore.png",
+            "artworkSd": "sd:native-art:Assets/Resources/CardArtwork/Magic/ExposedCore.png",
+            "figure": ""
+        },
+        {
+            "id": "template:Low Gravity",
+            "artwork": "native-art:Assets/Resources/CardArtwork/Magic/LowGravity.png",
+            "artworkSd": "sd:native-art:Assets/Resources/CardArtwork/Magic/LowGravity.png",
+            "figure": ""
+        },
+        {
+            "id": "template:Mana Storm",
+            "artwork": "native-art:Assets/Resources/CardArtwork/Magic/ManaStorm.png",
+            "artworkSd": "sd:native-art:Assets/Resources/CardArtwork/Magic/ManaStorm.png",
+            "figure": ""
+        },
+        {
+            "id": "template:Mana Toll",
+            "artwork": "native-art:Assets/Resources/CardArtwork/Magic/ManaToll.png",
+            "artworkSd": "sd:native-art:Assets/Resources/CardArtwork/Magic/ManaToll.png",
+            "figure": ""
+        },
+        {
+            "id": "template:Overdrive",
+            "artwork": "native-art:Assets/Resources/CardArtwork/Magic/Overdrive.png",
+            "artworkSd": "sd:native-art:Assets/Resources/CardArtwork/Magic/Overdrive.png",
+            "figure": ""
+        },
+        {
+            "id": "custom:d8f93426d72b5503b4a92a31a2634c43",
+            "artwork": "art:d8f93426d72b5503b4a92a31a2634c43.png",
+            "artworkSd": "sd:art:d8f93426d72b5503b4a92a31a2634c43.png",
+            "figure": ""
+        },
+        {
+            "id": "custom:37a1f487f6b45435b77e19a214266531",
+            "artwork": "art:37a1f487f6b45435b77e19a214266531.png",
+            "artworkSd": "sd:art:37a1f487f6b45435b77e19a214266531.png",
+            "figure": ""
+        },
+        {
+            "id": "custom:2a71ffcfe26757d9b4aab80bb0bd0a86",
+            "artwork": "art:2a71ffcfe26757d9b4aab80bb0bd0a86.png",
+            "artworkSd": "sd:art:2a71ffcfe26757d9b4aab80bb0bd0a86.png",
+            "figure": ""
+        },
+        {
+            "id": "template:Surge",
+            "artwork": "native-art:Assets/Resources/CardArtwork/Magic/Surge.png",
+            "artworkSd": "sd:native-art:Assets/Resources/CardArtwork/Magic/Surge.png",
+            "figure": ""
+        },
+        {
+            "id": "custom:cb9f5fdb94e150d6a470886cdef31199",
+            "artwork": "art:cb9f5fdb94e150d6a470886cdef31199.png",
+            "artworkSd": "sd:art:cb9f5fdb94e150d6a470886cdef31199.png",
+            "figure": ""
+        },
+        {
+            "id": "custom:7690b0debbac5b029d712f6f77a78ee9",
+            "artwork": "art:7690b0debbac5b029d712f6f77a78ee9.png",
+            "artworkSd": "sd:art:7690b0debbac5b029d712f6f77a78ee9.png",
+            "figure": ""
+        },
+        {
+            "id": "template:Shockwave",
+            "artwork": "native-art:Assets/Resources/CardArtwork/Magic/Shockwave.png",
+            "artworkSd": "sd:native-art:Assets/Resources/CardArtwork/Magic/Shockwave.png",
+            "figure": ""
+        },
+        {
+            "id": "template:Scout",
+            "artwork": "native-art:Assets/Resources/CardArtwork/Magic/Scout.png",
+            "artworkSd": "sd:native-art:Assets/Resources/CardArtwork/Magic/Scout.png",
+            "figure": ""
+        },
+        {
+            "id": "custom:e2410a9ea1ec5bbb95c4ab88d9924fa6",
+            "artwork": "art:e2410a9ea1ec5bbb95c4ab88d9924fa6.png",
+            "artworkSd": "sd:art:e2410a9ea1ec5bbb95c4ab88d9924fa6.png",
+            "figure": ""
+        },
+        {
+            "id": "custom:b044da5f183f5f909bec749ac88bd8b5",
+            "artwork": "art:b044da5f183f5f909bec749ac88bd8b5.png",
+            "artworkSd": "sd:art:b044da5f183f5f909bec749ac88bd8b5.png",
+            "figure": ""
+        },
+        {
+            "id": "custom:7657b3086a3c55baa050f2d75b5c66de",
+            "artwork": "art:7657b3086a3c55baa050f2d75b5c66de.png",
+            "artworkSd": "sd:art:7657b3086a3c55baa050f2d75b5c66de.png",
+            "figure": ""
+        },
+        {
+            "id": "template:Resupply",
+            "artwork": "native-art:Assets/Resources/CardArtwork/Magic/Resupply.png",
+            "artworkSd": "sd:native-art:Assets/Resources/CardArtwork/Magic/Resupply.png",
+            "figure": ""
+        },
+        {
+            "id": "template:Repair Wave",
+            "artwork": "native-art:Assets/Resources/CardArtwork/Magic/RepairWave.png",
+            "artworkSd": "sd:native-art:Assets/Resources/CardArtwork/Magic/RepairWave.png",
+            "figure": ""
+        },
+        {
+            "id": "template:Reload",
+            "artwork": "native-art:Assets/Resources/CardArtwork/Magic/Reload.png",
+            "artworkSd": "sd:native-art:Assets/Resources/CardArtwork/Magic/Reload.png",
+            "figure": ""
+        },
+        {
+            "id": "template:Recharge",
+            "artwork": "native-art:Assets/Resources/CardArtwork/Magic/Recharge.png",
+            "artworkSd": "sd:native-art:Assets/Resources/CardArtwork/Magic/Recharge.png",
+            "figure": ""
+        },
+        {
+            "id": "custom:999fbf249e505170beffc7f5d5ca44ef",
+            "artwork": "art:999fbf249e505170beffc7f5d5ca44ef.png",
+            "artworkSd": "sd:art:999fbf249e505170beffc7f5d5ca44ef.png",
+            "figure": ""
+        },
+        {
+            "id": "custom:810fb107fe5f537c9e276ee094c1958b",
+            "artwork": "art:810fb107fe5f537c9e276ee094c1958b.png",
+            "artworkSd": "sd:art:810fb107fe5f537c9e276ee094c1958b.png",
+            "figure": ""
+        },
+        {
+            "id": "custom:aed27b79f6d353f5b9d90c7bc2f9035f",
+            "artwork": "art:aed27b79f6d353f5b9d90c7bc2f9035f.png",
+            "artworkSd": "sd:art:aed27b79f6d353f5b9d90c7bc2f9035f.png",
+            "figure": ""
+        },
+        {
+            "id": "template:Precision Shot",
+            "artwork": "native-art:Assets/Resources/CardArtwork/Magic/PrecisionShot.png",
+            "artworkSd": "sd:native-art:Assets/Resources/CardArtwork/Magic/PrecisionShot.png",
+            "figure": ""
+        },
+        {
+            "id": "template:Piercing Shot",
+            "artwork": "native-art:Assets/Resources/CardArtwork/Magic/PiercingShot.png",
+            "artworkSd": "sd:native-art:Assets/Resources/CardArtwork/Magic/PiercingShot.png",
+            "figure": ""
+        },
+        {
+            "id": "custom:f1eb0ce912b0506cbd0afd082acb2243",
+            "artwork": "art:f1eb0ce912b0506cbd0afd082acb2243.png",
+            "artworkSd": "sd:art:f1eb0ce912b0506cbd0afd082acb2243.png",
+            "figure": ""
+        },
+        {
+            "id": "custom:99ce24a286e156899f8a46c97864f00d",
+            "artwork": "art:99ce24a286e156899f8a46c97864f00d.png",
+            "artworkSd": "sd:art:99ce24a286e156899f8a46c97864f00d.png",
+            "figure": ""
+        },
+        {
+            "id": "custom:884127865eee5f818f7b6b5f9ad9064f",
+            "artwork": "art:884127865eee5f818f7b6b5f9ad9064f.png",
+            "artworkSd": "sd:art:884127865eee5f818f7b6b5f9ad9064f.png",
+            "figure": ""
+        },
+        {
+            "id": "custom:0b18127ddccc546cb330c13b39973ed0",
+            "artwork": "art:0b18127ddccc546cb330c13b39973ed0.png",
+            "artworkSd": "sd:art:0b18127ddccc546cb330c13b39973ed0.png",
+            "figure": ""
+        },
+        {
+            "id": "custom:2dc52a00a5e15a87bad13db97a34afea",
+            "artwork": "art:2dc52a00a5e15a87bad13db97a34afea.png",
+            "artworkSd": "sd:art:2dc52a00a5e15a87bad13db97a34afea.png",
+            "figure": ""
+        },
+        {
+            "id": "custom:0a956bf673625fb3a88b474dbfa08569",
+            "artwork": "art:0a956bf673625fb3a88b474dbfa08569.png",
+            "artworkSd": "sd:art:0a956bf673625fb3a88b474dbfa08569.png",
+            "figure": ""
+        },
+        {
+            "id": "template:Field Repair",
+            "artwork": "native-art:Assets/Resources/CardArtwork/Magic/FieldRepair.png",
+            "artworkSd": "sd:native-art:Assets/Resources/CardArtwork/Magic/FieldRepair.png",
+            "figure": ""
+        },
+        {
+            "id": "template:Dispel",
+            "artwork": "native-art:Assets/Resources/CardArtwork/Magic/Dispel.png",
+            "artworkSd": "sd:native-art:Assets/Resources/CardArtwork/Magic/Dispel.png",
+            "figure": ""
+        },
+        {
+            "id": "template:Disable All",
+            "artwork": "native-art:Assets/Resources/CardArtwork/Magic/DisableAll.png",
+            "artworkSd": "sd:native-art:Assets/Resources/CardArtwork/Magic/DisableAll.png",
+            "figure": ""
+        },
+        {
+            "id": "template:Disable",
+            "artwork": "native-art:Assets/Resources/CardArtwork/Magic/Disable.png",
+            "artworkSd": "sd:native-art:Assets/Resources/CardArtwork/Magic/Disable.png",
+            "figure": ""
+        },
+        {
+            "id": "custom:98b65b88f9f05a3cb6495301a318caa0",
+            "artwork": "art:98b65b88f9f05a3cb6495301a318caa0.png",
+            "artworkSd": "sd:art:98b65b88f9f05a3cb6495301a318caa0.png",
+            "figure": ""
+        },
+        {
+            "id": "custom:ebcd0cd783545ff2a7869c1e1beacaa3",
+            "artwork": "art:ebcd0cd783545ff2a7869c1e1beacaa3.png",
+            "artworkSd": "sd:art:ebcd0cd783545ff2a7869c1e1beacaa3.png",
+            "figure": ""
+        }
+    ]
+}
