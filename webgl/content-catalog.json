@@ -19,14 +19,6 @@
             "crc": 3702298151
         },
         {
-            "key": "sd:art:aab4d11b87154cf4ae8a2adfb08e66ae.png",
-            "file": "webgl/artwork-444b655770f1ca360575001884ed15d3.bundle",
-            "hash": "fa71a8be4e33f5ec03ff6bf52b04320a",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 3350824568
-        },
-        {
             "key": "art:fa83d0fe83f14b60bf62c3f4a6b65225.png",
             "file": "webgl/artwork-a90d390d05c14b9514c84dd24a869d83.bundle",
             "hash": "c91eddf8cc9f2cdc6185d91d68a3cb3a",
@@ -41,14 +33,6 @@
             "assetName": "figure",
             "kind": "figure",
             "crc": 1875710359
-        },
-        {
-            "key": "sd:art:fa83d0fe83f14b60bf62c3f4a6b65225.png",
-            "file": "webgl/artwork-03c939a8b79449ee1d3134288f6d6384.bundle",
-            "hash": "16793ed4d73c901d1b6c5c5a23883f90",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 79279736
         },
         {
             "key": "art:8e1fbaa55ce64a76a042006c89c26f7f.png",
@@ -67,14 +51,6 @@
             "crc": 1063312441
         },
         {
-            "key": "sd:art:8e1fbaa55ce64a76a042006c89c26f7f.png",
-            "file": "webgl/artwork-b5cda902a98003fe3f2fb2a7618a0ae0.bundle",
-            "hash": "9beca4d32e5d9ea6d203fa0699c9bab6",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 313214220
-        },
-        {
             "key": "art:79b851f6d9f9447a9fc1b5a8c1f5c650.png",
             "file": "webgl/artwork-2d33213fff5e97578dd868e27cbfa0dd.bundle",
             "hash": "4592ed7970c36d30a60662de021edba1",
@@ -89,14 +65,6 @@
             "assetName": "figure",
             "kind": "figure",
             "crc": 2301290754
-        },
-        {
-            "key": "sd:art:79b851f6d9f9447a9fc1b5a8c1f5c650.png",
-            "file": "webgl/artwork-c1571d51074e6810c1e8f6db6c557264.bundle",
-            "hash": "e0d1cb17eae9d82de43fc0379ec3d9eb",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 181859467
         },
         {
             "key": "art:90c5ddb2d18f4118b51ad4a6a4eff4e5.png",
@@ -115,14 +83,6 @@
             "crc": 3491136568
         },
         {
-            "key": "sd:art:90c5ddb2d18f4118b51ad4a6a4eff4e5.png",
-            "file": "webgl/artwork-2d8f04a8dc3575a737c209258c840a24.bundle",
-            "hash": "65b153d604fe498dbf3d08e2b21c28e5",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 4045063436
-        },
-        {
             "key": "art:8896b8c24d134e6d8efcfeca6015092e.png",
             "file": "webgl/artwork-bf6ed6fab9f0a24e07bf9babcd26c141.bundle",
             "hash": "b6de1354c3936575021bbc28dd1984fd",
@@ -137,14 +97,6 @@
             "assetName": "figure",
             "kind": "figure",
             "crc": 711685097
-        },
-        {
-            "key": "sd:art:8896b8c24d134e6d8efcfeca6015092e.png",
-            "file": "webgl/artwork-02db04c109f3afaf42142da8f15d3196.bundle",
-            "hash": "dea4e261f50bf465d3e12ac547681398",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 2910499376
         },
         {
             "key": "art:eb4567ff413945e681c78f8a2647923b.png",
@@ -163,14 +115,6 @@
             "crc": 4182159429
         },
         {
-            "key": "sd:art:eb4567ff413945e681c78f8a2647923b.png",
-            "file": "webgl/artwork-02ffeda4a5732a0fc5d9ceac19129d97.bundle",
-            "hash": "6a66d92f541a40201534815b70943e2b",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 4176871767
-        },
-        {
             "key": "art:fe4abda1cc894ff49c4e4f33fb77b1e9.png",
             "file": "webgl/artwork-9fba36e886a04d012e44bcdf71aad4b5.bundle",
             "hash": "dfd1fd48cb7a45e0552e9bdd861ce090",
@@ -185,14 +129,6 @@
             "assetName": "figure",
             "kind": "figure",
             "crc": 2999867432
-        },
-        {
-            "key": "sd:art:fe4abda1cc894ff49c4e4f33fb77b1e9.png",
-            "file": "webgl/artwork-405de0bec5a85204e589200e0c622b8a.bundle",
-            "hash": "e95750a97b1f3066b2b4e383de0099c8",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 843844520
         },
         {
             "key": "art:519fcc13716a427fa885dd08ebf87ee6.png",
@@ -211,14 +147,6 @@
             "crc": 1436230345
         },
         {
-            "key": "sd:art:519fcc13716a427fa885dd08ebf87ee6.png",
-            "file": "webgl/artwork-3dd0851cc028e3f6cc00ba0d0d03c3ea.bundle",
-            "hash": "4f7734df609e1edba36561d72a5db721",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 542363678
-        },
-        {
             "key": "art:ec61aca106ff449c9afd79fb773b5460.png",
             "file": "webgl/artwork-27e4806f7c4765245450e6b60cd824c4.bundle",
             "hash": "c77073bac3616525d7c29a06a72c5fa7",
@@ -233,14 +161,6 @@
             "assetName": "figure",
             "kind": "figure",
             "crc": 4152057873
-        },
-        {
-            "key": "sd:art:ec61aca106ff449c9afd79fb773b5460.png",
-            "file": "webgl/artwork-7238b43d82b59aeb2574dae2355c6c55.bundle",
-            "hash": "874b7dda0cbde69f3d3fb1b21ae73bbb",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 620173077
         },
         {
             "key": "art:287ae274f6ca4443800339eec95b79c4.png",
@@ -259,14 +179,6 @@
             "crc": 817348117
         },
         {
-            "key": "sd:art:287ae274f6ca4443800339eec95b79c4.png",
-            "file": "webgl/artwork-22f3db6ffcf6fe3e14edbed08015e384.bundle",
-            "hash": "b28a67ff9ce929ea83eb6cceff7078db",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 4032940026
-        },
-        {
             "key": "art:4cfd7e6da7e14998a2c2a707eb0411d2.png",
             "file": "webgl/artwork-41297099354ec4f68335db297617147c.bundle",
             "hash": "b7100d04e55427d4c2760011cd8c4afa",
@@ -281,14 +193,6 @@
             "assetName": "figure",
             "kind": "figure",
             "crc": 210432006
-        },
-        {
-            "key": "sd:art:4cfd7e6da7e14998a2c2a707eb0411d2.png",
-            "file": "webgl/artwork-661933b18fbbc2eaa9e0128c185f1c1e.bundle",
-            "hash": "d8f4db5df59b1bdcb9c797fbdbf82dae",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 995867123
         },
         {
             "key": "art:aabfdaa0dd4540739288ac1378cba5e7.png",
@@ -307,14 +211,6 @@
             "crc": 210467977
         },
         {
-            "key": "sd:art:aabfdaa0dd4540739288ac1378cba5e7.png",
-            "file": "webgl/artwork-b5caf29e85d304ba315e88cf30c25e26.bundle",
-            "hash": "ff775e2e419a70386380a5c5c65ec8c6",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 4171376898
-        },
-        {
             "key": "art:bd6af5cd07dd4380b16ed426eaf8b16c.png",
             "file": "webgl/artwork-74678302ebd15f7e15b21f1409278edb.bundle",
             "hash": "0146774eb7f9b84b06dfbbe83759d2d7",
@@ -329,14 +225,6 @@
             "assetName": "figure",
             "kind": "figure",
             "crc": 3157244376
-        },
-        {
-            "key": "sd:art:bd6af5cd07dd4380b16ed426eaf8b16c.png",
-            "file": "webgl/artwork-8c8766178efa4b84e9e2e6023f644c46.bundle",
-            "hash": "1bae7a0299daea2a6502d0dab6a8aa66",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 590709889
         },
         {
             "key": "art:22b3a4df0f9e4403a75bd174632d196c.png",
@@ -355,14 +243,6 @@
             "crc": 1701809880
         },
         {
-            "key": "sd:art:22b3a4df0f9e4403a75bd174632d196c.png",
-            "file": "webgl/artwork-9ae8903f098ea9133add736374dcf07a.bundle",
-            "hash": "f5683fb8a9bf8fb389242328a138e75e",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 906318542
-        },
-        {
             "key": "art:32b65af5e98c4ce789101aca223aab3c.png",
             "file": "webgl/artwork-5b2d0989da386d5e547d51b530106950.bundle",
             "hash": "9be3be644c2049016d64c3e159b2749e",
@@ -377,14 +257,6 @@
             "assetName": "figure",
             "kind": "figure",
             "crc": 24645348
-        },
-        {
-            "key": "sd:art:32b65af5e98c4ce789101aca223aab3c.png",
-            "file": "webgl/artwork-279099f334ba28d861016ef124a9ee35.bundle",
-            "hash": "259afd2dc22d2eea500dbcb3bb2baf43",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 2696473621
         },
         {
             "key": "art:c639a7aa48c84d7c886d8a74299d05a0.png",
@@ -403,14 +275,6 @@
             "crc": 436276241
         },
         {
-            "key": "sd:art:c639a7aa48c84d7c886d8a74299d05a0.png",
-            "file": "webgl/artwork-ac5793bd7d1ac9c7999b8257c57b2afb.bundle",
-            "hash": "d0dfda82f204bb6f8d70ba3364a175a1",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 3189209409
-        },
-        {
             "key": "art:5fbbc30e79bb43b3aa519e32f172a348.png",
             "file": "webgl/artwork-c962709991008b42369a6c45793f3df9.bundle",
             "hash": "7e750172e63c29c937c4840c2014135c",
@@ -425,14 +289,6 @@
             "assetName": "figure",
             "kind": "figure",
             "crc": 2688683515
-        },
-        {
-            "key": "sd:art:5fbbc30e79bb43b3aa519e32f172a348.png",
-            "file": "webgl/artwork-38a67ea06da62f92a2379783e6b8a06a.bundle",
-            "hash": "84f9a0f02f231425465e5c6eae6e6e18",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 3102447959
         },
         {
             "key": "art:e247ee8ad68245158e65dcd321c45188.png",
@@ -451,14 +307,6 @@
             "crc": 1618761634
         },
         {
-            "key": "sd:art:e247ee8ad68245158e65dcd321c45188.png",
-            "file": "webgl/artwork-ec76ee6a97f1b0002d5636cdefa2e3a5.bundle",
-            "hash": "93aa2f7c87a8e3445668c38bd398354d",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 2321683322
-        },
-        {
             "key": "art:56360fbb978f4383a4940c198c48e930.png",
             "file": "webgl/artwork-3aeede7d1d738e5bb78169eecd03dbd5.bundle",
             "hash": "5a7bfa2e55692b90110752804cba169a",
@@ -473,14 +321,6 @@
             "assetName": "figure",
             "kind": "figure",
             "crc": 2538229173
-        },
-        {
-            "key": "sd:art:56360fbb978f4383a4940c198c48e930.png",
-            "file": "webgl/artwork-bd7f3da7f92173779090d708704343f5.bundle",
-            "hash": "54a88dd414a4726fdffea4bbe6e4d95b",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 2320744967
         },
         {
             "key": "art:16888b66f031457991db9d92838dd420.png",
@@ -499,14 +339,6 @@
             "crc": 1045228151
         },
         {
-            "key": "sd:art:16888b66f031457991db9d92838dd420.png",
-            "file": "webgl/artwork-f3f00ae394dd48ab4f4d8cd120aff05e.bundle",
-            "hash": "3e7746991c5b5ccb7bd5592795c0909a",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 2648400473
-        },
-        {
             "key": "art:4facb582cecf4688b4380bb6c0abf47e.png",
             "file": "webgl/artwork-6bb77ed0105b25a58ebc26300e655784.bundle",
             "hash": "fa4107855a17df03c02a449a63d8173a",
@@ -521,14 +353,6 @@
             "assetName": "figure",
             "kind": "figure",
             "crc": 3549398777
-        },
-        {
-            "key": "sd:art:4facb582cecf4688b4380bb6c0abf47e.png",
-            "file": "webgl/artwork-189163f57d70a755426aebc4b1b9defd.bundle",
-            "hash": "d9e9b3d997fd59a236be597df373cbb2",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 2280524320
         },
         {
             "key": "art:ec1d03c981a94bd9a2088b547e98cd50.png",
@@ -547,14 +371,6 @@
             "crc": 2051508535
         },
         {
-            "key": "sd:art:ec1d03c981a94bd9a2088b547e98cd50.png",
-            "file": "webgl/artwork-3691b9d4c9eb999e88f8a23652a6e765.bundle",
-            "hash": "1927117b907f55353a85ca1c24fbba46",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 1895522393
-        },
-        {
             "key": "art:259989f8bdb94ea69c41c0d45e377797.png",
             "file": "webgl/artwork-102bc0b7600682800bf97b368638e1e3.bundle",
             "hash": "20eeb938d474612c931008ab757ec898",
@@ -569,14 +385,6 @@
             "assetName": "figure",
             "kind": "figure",
             "crc": 492648713
-        },
-        {
-            "key": "sd:art:259989f8bdb94ea69c41c0d45e377797.png",
-            "file": "webgl/artwork-0c8edc43cf4af5d2e1c168a5c016e9b0.bundle",
-            "hash": "46b48fc9f86883018983f5e542f7c5fa",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 306527840
         },
         {
             "key": "art:5345a24545d24102b314e0ca79f95bf7.png",
@@ -595,14 +403,6 @@
             "crc": 3490908495
         },
         {
-            "key": "sd:art:5345a24545d24102b314e0ca79f95bf7.png",
-            "file": "webgl/artwork-29af653a9a4e3de6f48425cff1a229e1.bundle",
-            "hash": "51f40f9a542ce5a0e09359a95633c738",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 2948566526
-        },
-        {
             "key": "art:16f09a41029b46b3a99c2e2901e02a17.png",
             "file": "webgl/artwork-0e3c5cc110c40c00519a24ac707ce5c5.bundle",
             "hash": "9e8f57ac10e0cc76dc11b123d5d01ec7",
@@ -617,14 +417,6 @@
             "assetName": "figure",
             "kind": "figure",
             "crc": 429351678
-        },
-        {
-            "key": "sd:art:16f09a41029b46b3a99c2e2901e02a17.png",
-            "file": "webgl/artwork-3bf52edf4861ac6a1d43e8a19416f55e.bundle",
-            "hash": "b8004793d0929e50b72ed00e67ecb546",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 1784680074
         },
         {
             "key": "art:b59556553b4c4519b2885cd72a474410.png",
@@ -643,14 +435,6 @@
             "crc": 142547689
         },
         {
-            "key": "sd:art:b59556553b4c4519b2885cd72a474410.png",
-            "file": "webgl/artwork-79038517a6cab270a8203cbc3f3f4729.bundle",
-            "hash": "e262ccc241c907057ff191075fb4bbfd",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 4004165366
-        },
-        {
             "key": "art:ca2fb65e150d4760aa89ff2f07871e7e.png",
             "file": "webgl/artwork-6b4da1f2ad6575cb6f09255438aa987e.bundle",
             "hash": "5373f1ecc770bbc46d66a8cbbbbe3e28",
@@ -665,14 +449,6 @@
             "assetName": "figure",
             "kind": "figure",
             "crc": 2344561645
-        },
-        {
-            "key": "sd:art:ca2fb65e150d4760aa89ff2f07871e7e.png",
-            "file": "webgl/artwork-c24917271a6da7ae176c381aec514780.bundle",
-            "hash": "6b2c20d4ce1df4c2fcded24f12108511",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 1894141251
         },
         {
             "key": "art:80212b73ba684174b7ca023af747a821.png",
@@ -691,14 +467,6 @@
             "crc": 3699618413
         },
         {
-            "key": "sd:art:80212b73ba684174b7ca023af747a821.png",
-            "file": "webgl/artwork-a0ecf3a006c5b8235ea36a8b9cf21d07.bundle",
-            "hash": "c17e151bf92f39ac8f9b3328fb9a2ae7",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 2201695483
-        },
-        {
             "key": "art:12ad7c23c48a4c6f8eff751bbebc9988.png",
             "file": "webgl/artwork-77028a45ea1601116d40c839cf640ebc.bundle",
             "hash": "a06cc4d3cea5ae1260ab95d333f26684",
@@ -713,14 +481,6 @@
             "assetName": "figure",
             "kind": "figure",
             "crc": 4127017708
-        },
-        {
-            "key": "sd:art:12ad7c23c48a4c6f8eff751bbebc9988.png",
-            "file": "webgl/artwork-3c7187b611e06be4537a7d11522507c8.bundle",
-            "hash": "4efc56a1e5189bee7eae30dc8fc839e2",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 3428597153
         },
         {
             "key": "art:b6a74f119ec842728fe4da3c034f1dc0.png",
@@ -739,14 +499,6 @@
             "crc": 1052296811
         },
         {
-            "key": "sd:art:b6a74f119ec842728fe4da3c034f1dc0.png",
-            "file": "webgl/artwork-e8d4c0cd1e9fb84986aecc4ce3519f2b.bundle",
-            "hash": "5178609b76425797349cddb13e44fe28",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 1598032388
-        },
-        {
             "key": "art:615102cdbb4f4d34b05c7e5b923b8da4.png",
             "file": "webgl/artwork-d382852c64918eaf9bffa32b1bab0ce1.bundle",
             "hash": "615909a8e2d0ff1d2c07079c63198f05",
@@ -761,14 +513,6 @@
             "assetName": "figure",
             "kind": "figure",
             "crc": 1047637754
-        },
-        {
-            "key": "sd:art:615102cdbb4f4d34b05c7e5b923b8da4.png",
-            "file": "webgl/artwork-42f506c330bdc7b87b35fa24beb7b682.bundle",
-            "hash": "ee845d2075310b4b922487f2b369bad5",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 3463876806
         },
         {
             "key": "art:5a025410c1584fc39162349fd1f9c3bb.png",
@@ -787,14 +531,6 @@
             "crc": 2609865333
         },
         {
-            "key": "sd:art:5a025410c1584fc39162349fd1f9c3bb.png",
-            "file": "webgl/artwork-0779d251447d9e08b7cd0d74a2bf5079.bundle",
-            "hash": "ba89ba07130f9a10ecb2c573ea2c1730",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 2888687782
-        },
-        {
             "key": "art:4bf077b595f44280a6076964ab4e5c62.png",
             "file": "webgl/artwork-40d3798e7573cd03c814ebaa973239b9.bundle",
             "hash": "ec45f0a39c4a1a5bc19a5d5d89c9c217",
@@ -809,14 +545,6 @@
             "assetName": "figure",
             "kind": "figure",
             "crc": 2966497103
-        },
-        {
-            "key": "sd:art:4bf077b595f44280a6076964ab4e5c62.png",
-            "file": "webgl/artwork-628330404fbb8dd780a0c30cad94e2f0.bundle",
-            "hash": "8df7016bd1002eb9468578c5b81890c3",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 2924045036
         },
         {
             "key": "native-art:Assets/Resources/CardArtwork/Sanji.png",
@@ -835,14 +563,6 @@
             "crc": 504916135
         },
         {
-            "key": "sd:native-art:Assets/Resources/CardArtwork/Sanji.png",
-            "file": "webgl/artwork-01dbd32d191b1e3a01f02f28d1b885cf.bundle",
-            "hash": "c429fe34945aac6986e9769816866ce1",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 3076478753
-        },
-        {
             "key": "art:e54f89f20c4f41459097b5b4939fbe7b.png",
             "file": "webgl/artwork-93e7390132e1729d66e19502be5e2536.bundle",
             "hash": "08167bc7cda524e121eafddbe4ba656b",
@@ -857,14 +577,6 @@
             "assetName": "figure",
             "kind": "figure",
             "crc": 1717775355
-        },
-        {
-            "key": "sd:art:e54f89f20c4f41459097b5b4939fbe7b.png",
-            "file": "webgl/artwork-05f1f14adeb705b1ff919a9d3a724e5d.bundle",
-            "hash": "a2f493bdcd883e24c687047adae83c16",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 1361135655
         },
         {
             "key": "art:10f9e85d36ce4362b498992dadf4230c.png",
@@ -883,14 +595,6 @@
             "crc": 3868867044
         },
         {
-            "key": "sd:art:10f9e85d36ce4362b498992dadf4230c.png",
-            "file": "webgl/artwork-9c2141a3f85438c829363ddaef2feecf.bundle",
-            "hash": "c8407f4ff23fbf2764ec8a29897bfb7e",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 2398398314
-        },
-        {
             "key": "art:b951f053a32d4739915c46348b3e7013.png",
             "file": "webgl/artwork-d8d59a2cd5ee852822db831096ee2733.bundle",
             "hash": "b1d375eabd49db48c8f6cd1910aac8be",
@@ -905,14 +609,6 @@
             "assetName": "figure",
             "kind": "figure",
             "crc": 231087925
-        },
-        {
-            "key": "sd:art:b951f053a32d4739915c46348b3e7013.png",
-            "file": "webgl/artwork-fd3e27da9577db5b07d09bfd7be68f46.bundle",
-            "hash": "e4d1686868f2be3d93dc485555687d89",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 401462143
         },
         {
             "key": "art:7fc855d0a5c04e8f81ea8c6de8930b72.png",
@@ -931,14 +627,6 @@
             "crc": 287689669
         },
         {
-            "key": "sd:art:7fc855d0a5c04e8f81ea8c6de8930b72.png",
-            "file": "webgl/artwork-6e0b0ad392490193315a0a2c6802599b.bundle",
-            "hash": "1f6a69b30977166188fa823b59b51d69",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 4199046321
-        },
-        {
             "key": "art:32d7ecc38517462d84efef3bde9c805d.png",
             "file": "webgl/artwork-bb2b56f046659e6bba8d82fb0b73e6b8.bundle",
             "hash": "8178c83fd79c28636a72dabeaedceef6",
@@ -953,14 +641,6 @@
             "assetName": "figure",
             "kind": "figure",
             "crc": 4121435918
-        },
-        {
-            "key": "sd:art:32d7ecc38517462d84efef3bde9c805d.png",
-            "file": "webgl/artwork-7afea1cc9433b182c338f345c4554ef2.bundle",
-            "hash": "e032494dbc1487b465daacd1fe761585",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 2927057278
         },
         {
             "key": "art:118b499112164d46b895b58cfa98a23f.png",
@@ -979,14 +659,6 @@
             "crc": 3669806940
         },
         {
-            "key": "sd:art:118b499112164d46b895b58cfa98a23f.png",
-            "file": "webgl/artwork-90611214cb57287b7447bfac4641afad.bundle",
-            "hash": "b1d9bb26fecf1b5d8061d35d1b1d2b28",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 4121818794
-        },
-        {
             "key": "art:7e86899859ea452884f98d33028bad0b.png",
             "file": "webgl/artwork-0c95ae0c0551e99a84bf6eeabc347aef.bundle",
             "hash": "7bfbb376c3793ab114a93598e136642d",
@@ -1001,14 +673,6 @@
             "assetName": "figure",
             "kind": "figure",
             "crc": 1978263477
-        },
-        {
-            "key": "sd:art:7e86899859ea452884f98d33028bad0b.png",
-            "file": "webgl/artwork-03069c76e7a958a8335608bdbd8ff0db.bundle",
-            "hash": "c733852df526d43de83ea0785195024f",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 1404617622
         },
         {
             "key": "art:b8524abc308d446d9f32ebd2cde65410.png",
@@ -1027,14 +691,6 @@
             "crc": 2074592909
         },
         {
-            "key": "sd:art:b8524abc308d446d9f32ebd2cde65410.png",
-            "file": "webgl/artwork-31bce97ee456127c2718a98a1770e465.bundle",
-            "hash": "d9d35f4432aa82313c7313f9815d3bf9",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 1656565045
-        },
-        {
             "key": "art:652a065d1cfe464db2b7fe0ad8fb458b.png",
             "file": "webgl/artwork-29c97059785eb0b91bbdabf8fae8a5c0.bundle",
             "hash": "31c86ba53986421ff6c8eae0610b32e9",
@@ -1049,14 +705,6 @@
             "assetName": "figure",
             "kind": "figure",
             "crc": 4269821713
-        },
-        {
-            "key": "sd:art:652a065d1cfe464db2b7fe0ad8fb458b.png",
-            "file": "webgl/artwork-cc3c80a4dd026b9ef063f41d4eba3e87.bundle",
-            "hash": "8fd01f4261f37fd1496ae28037c40074",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 712955159
         },
         {
             "key": "art:6f26c0f878e64f9aa4d5821fe9e38be9.png",
@@ -1075,28 +723,12 @@
             "crc": 2710884358
         },
         {
-            "key": "sd:art:6f26c0f878e64f9aa4d5821fe9e38be9.png",
-            "file": "webgl/artwork-aaa4ea883d6afc830b39503b600ea078.bundle",
-            "hash": "c7e4af0ff3c5f744f4a0092fd21f3903",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 185377611
-        },
-        {
             "key": "native-art:Assets/Resources/CardArtwork/Magic/ArmorBreak.png",
             "file": "webgl/artwork-616e8e0aba92c5b25664b661c3244d40.bundle",
             "hash": "6f65b29a3cf1cc1b75bd40f3578435fb",
             "assetName": "artwork",
             "kind": "artwork",
             "crc": 3228591302
-        },
-        {
-            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/ArmorBreak.png",
-            "file": "webgl/artwork-ffa6abd4a38d3cb6d1d8c33347883df3.bundle",
-            "hash": "ef6fb15fdcf8978f14ead009779a32f6",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 3962753058
         },
         {
             "key": "native-art:Assets/Resources/CardArtwork/Magic/Battlefield.png",
@@ -1107,28 +739,12 @@
             "crc": 1633055139
         },
         {
-            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/Battlefield.png",
-            "file": "webgl/artwork-909b11176478c35097baffb57d713b13.bundle",
-            "hash": "7e2dc711e2bc8f64350cc08f69b263a0",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 2901845811
-        },
-        {
             "key": "native-art:Assets/Resources/CardArtwork/Magic/Corrosion.png",
             "file": "webgl/artwork-f010c01331dc9f6237c81a5f0fda34f3.bundle",
             "hash": "5d5777d1547571c045a8e4b819a79812",
             "assetName": "artwork",
             "kind": "artwork",
             "crc": 1823298132
-        },
-        {
-            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/Corrosion.png",
-            "file": "webgl/artwork-6c481f3f0b2de013bf8b0ecb5101071e.bundle",
-            "hash": "35704b95dffe33e4364b589dde92e5a6",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 2337168060
         },
         {
             "key": "native-art:Assets/Resources/CardArtwork/Magic/Efficiency.png",
@@ -1139,28 +755,12 @@
             "crc": 1545025744
         },
         {
-            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/Efficiency.png",
-            "file": "webgl/artwork-5b729c3468ef84c4a7bc91e5dd7af5d8.bundle",
-            "hash": "81d992c88e7c0f5056daee2a67174a76",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 1356738249
-        },
-        {
             "key": "art:0b70c5facf8e58a899a937b8b68b67fe.png",
             "file": "webgl/artwork-94212ca79d00ed313561440b5d889861.bundle",
             "hash": "2a0fd8ca9a58516f322b934e577e9556",
             "assetName": "artwork",
             "kind": "artwork",
             "crc": 2594028786
-        },
-        {
-            "key": "sd:art:0b70c5facf8e58a899a937b8b68b67fe.png",
-            "file": "webgl/artwork-0b95f973d968839827e23c4bebf5bb43.bundle",
-            "hash": "740ca2a180271d9b3a987326d9dab423",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 2274239091
         },
         {
             "key": "native-art:Assets/Resources/CardArtwork/Magic/LongToll.png",
@@ -1171,28 +771,12 @@
             "crc": 1406823418
         },
         {
-            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/LongToll.png",
-            "file": "webgl/artwork-e5a546bc1b9412aa64ed2a944b40e8ea.bundle",
-            "hash": "04147573a17b26125e117534fb3ae169",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 681526696
-        },
-        {
             "key": "native-art:Assets/Resources/CardArtwork/Magic/ExposedCore.png",
             "file": "webgl/artwork-f62071041d5cef827b667de4258fd261.bundle",
             "hash": "b64222f42a21cbaafda2d3d20b33d57a",
             "assetName": "artwork",
             "kind": "artwork",
             "crc": 2227224611
-        },
-        {
-            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/ExposedCore.png",
-            "file": "webgl/artwork-1a93964616eac55fad7c0cfb963f07a9.bundle",
-            "hash": "0aca137ca5a13cba508275cd19ddca7f",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 2026969695
         },
         {
             "key": "native-art:Assets/Resources/CardArtwork/Magic/LowGravity.png",
@@ -1203,28 +787,12 @@
             "crc": 965795204
         },
         {
-            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/LowGravity.png",
-            "file": "webgl/artwork-f27f35f0d5cfde3e1e733f284a929589.bundle",
-            "hash": "b0ac2e47f8a60cf49116dbd99b16f43e",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 2723205753
-        },
-        {
             "key": "native-art:Assets/Resources/CardArtwork/Magic/ManaStorm.png",
             "file": "webgl/artwork-0600d1700d43d76d13aa9bf03ab21431.bundle",
             "hash": "0d954b4d18cdf27b22ea3f3246d4bd78",
             "assetName": "artwork",
             "kind": "artwork",
             "crc": 3174699276
-        },
-        {
-            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/ManaStorm.png",
-            "file": "webgl/artwork-d12f8bded83e41349bdabe3b91f279a2.bundle",
-            "hash": "b3560e8dfffb7a4a7ba151e4424a8452",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 513259499
         },
         {
             "key": "native-art:Assets/Resources/CardArtwork/Magic/ManaToll.png",
@@ -1235,28 +803,12 @@
             "crc": 705265059
         },
         {
-            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/ManaToll.png",
-            "file": "webgl/artwork-a4c76eadf227f1def4c47f19320c43e6.bundle",
-            "hash": "23ebc2316500eb690e79d7df8e481b0a",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 757813183
-        },
-        {
             "key": "native-art:Assets/Resources/CardArtwork/Magic/Overdrive.png",
             "file": "webgl/artwork-1f75029e2f83139f18ed3330483fbadc.bundle",
             "hash": "32582faf3390d78aa67510052930d1a9",
             "assetName": "artwork",
             "kind": "artwork",
             "crc": 1646482929
-        },
-        {
-            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/Overdrive.png",
-            "file": "webgl/artwork-bd270d63cb0243cff381c636742a85fd.bundle",
-            "hash": "6fd39ab682882b403a91385ea2635edc",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 1174854530
         },
         {
             "key": "art:d8f93426d72b5503b4a92a31a2634c43.png",
@@ -1267,28 +819,12 @@
             "crc": 868115986
         },
         {
-            "key": "sd:art:d8f93426d72b5503b4a92a31a2634c43.png",
-            "file": "webgl/artwork-f0928e4fe2de249074e6f1459a8b1603.bundle",
-            "hash": "066e7af6d2d1ee6850b368f0a6602ee1",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 3432600257
-        },
-        {
             "key": "art:37a1f487f6b45435b77e19a214266531.png",
             "file": "webgl/artwork-4b2f53046974d2d195cfea1e690e2380.bundle",
             "hash": "4a7e1e37e9020a439354e158b1aeffb0",
             "assetName": "artwork",
             "kind": "artwork",
             "crc": 703982146
-        },
-        {
-            "key": "sd:art:37a1f487f6b45435b77e19a214266531.png",
-            "file": "webgl/artwork-c2f206ce6831eef813c5c7cfbb583bd0.bundle",
-            "hash": "961aae24dc20547794b59fad8e095a91",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 1484990597
         },
         {
             "key": "art:2a71ffcfe26757d9b4aab80bb0bd0a86.png",
@@ -1299,28 +835,12 @@
             "crc": 2457173039
         },
         {
-            "key": "sd:art:2a71ffcfe26757d9b4aab80bb0bd0a86.png",
-            "file": "webgl/artwork-eac94ebdd4f2101bf44807ed99a65f76.bundle",
-            "hash": "b519e784d8a79fd77c780ab0bb5a7c65",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 367974395
-        },
-        {
             "key": "native-art:Assets/Resources/CardArtwork/Magic/Surge.png",
             "file": "webgl/artwork-0d4781312422af42427d24559728f1b9.bundle",
             "hash": "b3120c4ea2b8002ede45082739ba8bf1",
             "assetName": "artwork",
             "kind": "artwork",
             "crc": 2274508638
-        },
-        {
-            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/Surge.png",
-            "file": "webgl/artwork-765acc45bffa93e560cfd02e050dfe88.bundle",
-            "hash": "64ce9e771256fd83beb658e7e58cc7af",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 3958523601
         },
         {
             "key": "art:cb9f5fdb94e150d6a470886cdef31199.png",
@@ -1331,28 +851,12 @@
             "crc": 677222806
         },
         {
-            "key": "sd:art:cb9f5fdb94e150d6a470886cdef31199.png",
-            "file": "webgl/artwork-93d35ae51c66e3ee34e81cdfd8e77fe0.bundle",
-            "hash": "585ff222fd132fa867e5e6b653f8c93f",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 48459131
-        },
-        {
             "key": "art:7690b0debbac5b029d712f6f77a78ee9.png",
             "file": "webgl/artwork-d27efd88ef04713de115d78b3800805a.bundle",
             "hash": "9b80b6a44620e714e05909b087ca3c42",
             "assetName": "artwork",
             "kind": "artwork",
             "crc": 3516059178
-        },
-        {
-            "key": "sd:art:7690b0debbac5b029d712f6f77a78ee9.png",
-            "file": "webgl/artwork-246c1af0a646c7aa5e6dc97a1f2916a9.bundle",
-            "hash": "439da5cf0075a6fbb3e13a536308b879",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 530815968
         },
         {
             "key": "native-art:Assets/Resources/CardArtwork/Magic/Shockwave.png",
@@ -1363,28 +867,12 @@
             "crc": 1943184243
         },
         {
-            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/Shockwave.png",
-            "file": "webgl/artwork-56c92e14e84b5c3a4e178d78bff1bd77.bundle",
-            "hash": "6a1a1124f845fde62e8a21caf74dd90c",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 3472073733
-        },
-        {
             "key": "native-art:Assets/Resources/CardArtwork/Magic/Scout.png",
             "file": "webgl/artwork-b02d1eb26dc331280569fdc9c06f0503.bundle",
             "hash": "5599dc0fdf61873890aa0f38ea7179fe",
             "assetName": "artwork",
             "kind": "artwork",
             "crc": 2806771611
-        },
-        {
-            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/Scout.png",
-            "file": "webgl/artwork-1bd1d58bc9736e19274661adef397be1.bundle",
-            "hash": "0166c3ab45ba40fac36887c4dec7e41d",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 214859174
         },
         {
             "key": "art:e2410a9ea1ec5bbb95c4ab88d9924fa6.png",
@@ -1395,28 +883,12 @@
             "crc": 3425807608
         },
         {
-            "key": "sd:art:e2410a9ea1ec5bbb95c4ab88d9924fa6.png",
-            "file": "webgl/artwork-82f57fc2e4fd876fe416639a87725e68.bundle",
-            "hash": "5f85b1a7b6c1995408b2b4f6516f8ca8",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 2144327123
-        },
-        {
             "key": "art:b044da5f183f5f909bec749ac88bd8b5.png",
             "file": "webgl/artwork-9f388fa813f48363521a975316b30a53.bundle",
             "hash": "396727a4d7002f2b07122d885c92b110",
             "assetName": "artwork",
             "kind": "artwork",
             "crc": 1526621858
-        },
-        {
-            "key": "sd:art:b044da5f183f5f909bec749ac88bd8b5.png",
-            "file": "webgl/artwork-7949def99e16ec90a35e25f21af574d1.bundle",
-            "hash": "647fed967e14c52d306f919a40e0d951",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 1944331397
         },
         {
             "key": "art:7657b3086a3c55baa050f2d75b5c66de.png",
@@ -1427,28 +899,12 @@
             "crc": 3176631141
         },
         {
-            "key": "sd:art:7657b3086a3c55baa050f2d75b5c66de.png",
-            "file": "webgl/artwork-570a2a4d101d219dcea026397da8e4b5.bundle",
-            "hash": "d97ff2a466dd71b5ffa6dfafb4792745",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 107956772
-        },
-        {
             "key": "native-art:Assets/Resources/CardArtwork/Magic/Resupply.png",
             "file": "webgl/artwork-1497098ef301b839f296ddfcc612ed25.bundle",
             "hash": "43f92e3ee980397949d01049e1477ca7",
             "assetName": "artwork",
             "kind": "artwork",
             "crc": 2437766200
-        },
-        {
-            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/Resupply.png",
-            "file": "webgl/artwork-726f702a0bb5b7cbf79ba9f93f9542cd.bundle",
-            "hash": "9d8eb5f6c3de1c04876abcb2fed89e5f",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 1481213268
         },
         {
             "key": "native-art:Assets/Resources/CardArtwork/Magic/RepairWave.png",
@@ -1459,28 +915,12 @@
             "crc": 1369530912
         },
         {
-            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/RepairWave.png",
-            "file": "webgl/artwork-84d05d8c6ba4b06db95ed7207fbfa12b.bundle",
-            "hash": "42008b50c5ad74b9567dad1774c6deba",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 1514329210
-        },
-        {
             "key": "native-art:Assets/Resources/CardArtwork/Magic/Reload.png",
             "file": "webgl/artwork-5c460d8ff7fba759915539cf91e75bd3.bundle",
             "hash": "557ab5a4c84a10cb97417751cce6d8b1",
             "assetName": "artwork",
             "kind": "artwork",
             "crc": 2830592473
-        },
-        {
-            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/Reload.png",
-            "file": "webgl/artwork-09a512ab5dbf5fa100fdcb7717683491.bundle",
-            "hash": "1625b0a104ff06e0c8959ba95b703885",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 3489208552
         },
         {
             "key": "native-art:Assets/Resources/CardArtwork/Magic/Recharge.png",
@@ -1491,28 +931,12 @@
             "crc": 3379882574
         },
         {
-            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/Recharge.png",
-            "file": "webgl/artwork-b871345a6ff0973f071423501e1dc148.bundle",
-            "hash": "a4588e07881a33bfe1e3a0b5fe24c9bb",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 1111597944
-        },
-        {
             "key": "art:999fbf249e505170beffc7f5d5ca44ef.png",
             "file": "webgl/artwork-68791f319612f1ae66914b5eb908a7db.bundle",
             "hash": "64b8db942cf170e0715e71736295c186",
             "assetName": "artwork",
             "kind": "artwork",
             "crc": 494052393
-        },
-        {
-            "key": "sd:art:999fbf249e505170beffc7f5d5ca44ef.png",
-            "file": "webgl/artwork-ff9cee509c4a24c3ee8f00583b2cfb6a.bundle",
-            "hash": "c9d25618e5e7d8f4fca38132e1bd9878",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 846665039
         },
         {
             "key": "art:810fb107fe5f537c9e276ee094c1958b.png",
@@ -1523,28 +947,12 @@
             "crc": 2400795668
         },
         {
-            "key": "sd:art:810fb107fe5f537c9e276ee094c1958b.png",
-            "file": "webgl/artwork-c4c9a666cbaa54212a349597fb7940c4.bundle",
-            "hash": "bd9f29e5d626ba28d33ad6ecfc221541",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 3243427950
-        },
-        {
             "key": "art:aed27b79f6d353f5b9d90c7bc2f9035f.png",
             "file": "webgl/artwork-a741d7c5532ffad7e41d9fd56bce364b.bundle",
             "hash": "bf154b1792f76274a3ed81b587bb7af8",
             "assetName": "artwork",
             "kind": "artwork",
             "crc": 2757132458
-        },
-        {
-            "key": "sd:art:aed27b79f6d353f5b9d90c7bc2f9035f.png",
-            "file": "webgl/artwork-e829dde33f6544f4f00c069334c37669.bundle",
-            "hash": "ecae1a5f05a94fac1561979fbbeff492",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 2195956598
         },
         {
             "key": "native-art:Assets/Resources/CardArtwork/Magic/PrecisionShot.png",
@@ -1555,28 +963,12 @@
             "crc": 3165265613
         },
         {
-            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/PrecisionShot.png",
-            "file": "webgl/artwork-5afaf2bb46ec7d57dbb8f4b14d385b14.bundle",
-            "hash": "59a0645e82e5713ca13333ae3ac4d0c3",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 3522723262
-        },
-        {
             "key": "native-art:Assets/Resources/CardArtwork/Magic/PiercingShot.png",
             "file": "webgl/artwork-43b26045db056dc01472483d5050719b.bundle",
             "hash": "303738835cdba1a9a8d711d0b9684baf",
             "assetName": "artwork",
             "kind": "artwork",
             "crc": 4225341937
-        },
-        {
-            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/PiercingShot.png",
-            "file": "webgl/artwork-b6be5192f2d6b2fb91d9e4de56094b31.bundle",
-            "hash": "f764e9557ea983bc9628801746424410",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 754759722
         },
         {
             "key": "art:f1eb0ce912b0506cbd0afd082acb2243.png",
@@ -1587,28 +979,12 @@
             "crc": 1520182680
         },
         {
-            "key": "sd:art:f1eb0ce912b0506cbd0afd082acb2243.png",
-            "file": "webgl/artwork-14cc22c1852411069c32b9b62537340d.bundle",
-            "hash": "6bc6f67aaadfeed245104580548d1528",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 185347367
-        },
-        {
             "key": "art:99ce24a286e156899f8a46c97864f00d.png",
             "file": "webgl/artwork-acb628c66530fd63fdd5a2b6ae60575e.bundle",
             "hash": "fc9a18cc796b18e3054621d294dd157c",
             "assetName": "artwork",
             "kind": "artwork",
             "crc": 401721664
-        },
-        {
-            "key": "sd:art:99ce24a286e156899f8a46c97864f00d.png",
-            "file": "webgl/artwork-5ef274acd53a1cdfb7d8a1630a2a29a8.bundle",
-            "hash": "7125994e502caf58e5a7947a18df5962",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 4155532071
         },
         {
             "key": "art:884127865eee5f818f7b6b5f9ad9064f.png",
@@ -1619,28 +995,12 @@
             "crc": 1225529181
         },
         {
-            "key": "sd:art:884127865eee5f818f7b6b5f9ad9064f.png",
-            "file": "webgl/artwork-7ce8391c273c57f289fb10f270d7deff.bundle",
-            "hash": "ae6666900216f75403c7b745626d6fd6",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 1453069350
-        },
-        {
             "key": "art:0b18127ddccc546cb330c13b39973ed0.png",
             "file": "webgl/artwork-75ff33db954879617f3822cbac9aabfe.bundle",
             "hash": "b7308d650af656d6402317900e7b8c62",
             "assetName": "artwork",
             "kind": "artwork",
             "crc": 2184933786
-        },
-        {
-            "key": "sd:art:0b18127ddccc546cb330c13b39973ed0.png",
-            "file": "webgl/artwork-4a7f19344152dfc9c8c67b4424c0d7d6.bundle",
-            "hash": "fa079c111874fd519313c4d68de4183d",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 972779284
         },
         {
             "key": "art:2dc52a00a5e15a87bad13db97a34afea.png",
@@ -1651,28 +1011,12 @@
             "crc": 2049040678
         },
         {
-            "key": "sd:art:2dc52a00a5e15a87bad13db97a34afea.png",
-            "file": "webgl/artwork-1187d0796cf3754e6d6b674cd0c57b80.bundle",
-            "hash": "deb5dc334157d1d7dd0d3234e2ad0297",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 2793160690
-        },
-        {
             "key": "art:0a956bf673625fb3a88b474dbfa08569.png",
             "file": "webgl/artwork-b674825452a35b6e1248f080a69f5c2e.bundle",
             "hash": "4dbc68f8d16f5bc0a7c445c08bda0bc5",
             "assetName": "artwork",
             "kind": "artwork",
             "crc": 2283722933
-        },
-        {
-            "key": "sd:art:0a956bf673625fb3a88b474dbfa08569.png",
-            "file": "webgl/artwork-b54f96dbf3b5211a11b8183ec8455f57.bundle",
-            "hash": "876dcfe24f8862e4c70061891fe3e7d2",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 322780772
         },
         {
             "key": "native-art:Assets/Resources/CardArtwork/Magic/FieldRepair.png",
@@ -1683,28 +1027,12 @@
             "crc": 4109846572
         },
         {
-            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/FieldRepair.png",
-            "file": "webgl/artwork-a90513e6fa8e60a9bd7afb22b87c2688.bundle",
-            "hash": "593ce233a9c9441c58a8296d39baf8f2",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 3546989329
-        },
-        {
             "key": "native-art:Assets/Resources/CardArtwork/Magic/Dispel.png",
             "file": "webgl/artwork-58707564e9bb592b34c7178c5b7f4f7d.bundle",
             "hash": "cd878c92e19d5e97df72b5619f2d97a4",
             "assetName": "artwork",
             "kind": "artwork",
             "crc": 1820950336
-        },
-        {
-            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/Dispel.png",
-            "file": "webgl/artwork-9f7403bdf3bbac1772bad42f2837c565.bundle",
-            "hash": "32c4775743a05991443d619158ee0df3",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 920633678
         },
         {
             "key": "native-art:Assets/Resources/CardArtwork/Magic/DisableAll.png",
@@ -1715,28 +1043,12 @@
             "crc": 2511308928
         },
         {
-            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/DisableAll.png",
-            "file": "webgl/artwork-f02af77884ca680469b87954d0fd4a90.bundle",
-            "hash": "00538d73777b0cd47fd1b209fa7508f6",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 513004616
-        },
-        {
             "key": "native-art:Assets/Resources/CardArtwork/Magic/Disable.png",
             "file": "webgl/artwork-1c5783f528feccd5f9576269e6a59569.bundle",
             "hash": "306d5b5d4d5e62e88ef51ba3745f010d",
             "assetName": "artwork",
             "kind": "artwork",
             "crc": 1804443031
-        },
-        {
-            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/Disable.png",
-            "file": "webgl/artwork-de914f52f62797a19617d7761dad61f4.bundle",
-            "hash": "9f92b0f07e68f52d15b9438f64795314",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 2927531455
         },
         {
             "key": "art:98b65b88f9f05a3cb6495301a318caa0.png",
@@ -1747,28 +1059,12 @@
             "crc": 758779567
         },
         {
-            "key": "sd:art:98b65b88f9f05a3cb6495301a318caa0.png",
-            "file": "webgl/artwork-de5189f52e389dd038ddea0f1a763303.bundle",
-            "hash": "3f1969a42266b8a2bb7d87a262713770",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 2333498735
-        },
-        {
             "key": "art:72c4cb54e407538ba6db7ce7a2690778.png",
             "file": "webgl/artwork-146953ffaa36a3a6003ed56c286f6131.bundle",
             "hash": "1bfb78b4cf939b128f23f81601d3ba16",
             "assetName": "artwork",
             "kind": "artwork",
             "crc": 2449331255
-        },
-        {
-            "key": "sd:art:72c4cb54e407538ba6db7ce7a2690778.png",
-            "file": "webgl/artwork-b95d2cee685aff6f6b779eea6a1a4475.bundle",
-            "hash": "db4c1f028210e275522bd987a3483e42",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 2084101144
         },
         {
             "key": "art:05930bb701735f95974d192a461ef930.png",
@@ -1779,28 +1075,12 @@
             "crc": 4274342199
         },
         {
-            "key": "sd:art:05930bb701735f95974d192a461ef930.png",
-            "file": "webgl/artwork-f2b218b49c4318742deb9d037a4db780.bundle",
-            "hash": "737f74a82fafb8e55e17c893fa20d707",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 3496602842
-        },
-        {
             "key": "art:4685c60f4b715bdcbaacf123a71f2113.png",
             "file": "webgl/artwork-79f146e5ceb3280ffb65eaa5f75a4ffd.bundle",
             "hash": "47a31c0210a1be445051bc90f77bd96f",
             "assetName": "artwork",
             "kind": "artwork",
             "crc": 3587712532
-        },
-        {
-            "key": "sd:art:4685c60f4b715bdcbaacf123a71f2113.png",
-            "file": "webgl/artwork-f13da3af6308f015e632a6f6601dbb47.bundle",
-            "hash": "29776166447529dd129f914ff6981245",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 2788111426
         },
         {
             "key": "art:c9be373ed3265babaa47b0c61d4fc153.png",
@@ -1811,28 +1091,12 @@
             "crc": 2161299628
         },
         {
-            "key": "sd:art:c9be373ed3265babaa47b0c61d4fc153.png",
-            "file": "webgl/artwork-b2c03c078a22511703dbe5acdd54b8ea.bundle",
-            "hash": "24c8076f7987a6db8a319dffc260c072",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 3509241274
-        },
-        {
             "key": "art:518d4eb863395b6e9c50bbbaea9d10d5.png",
             "file": "webgl/artwork-5162076623c872ccc211a7b45cb42863.bundle",
             "hash": "8224db89869edb7fc03b507d21dec75c",
             "assetName": "artwork",
             "kind": "artwork",
             "crc": 2958539873
-        },
-        {
-            "key": "sd:art:518d4eb863395b6e9c50bbbaea9d10d5.png",
-            "file": "webgl/artwork-b147593aed8970725efa5cbf306de601.bundle",
-            "hash": "11f003f7cc934746886afe6e163fe006",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 49616014
         },
         {
             "key": "art:22e2c78f77a9574ba6d909c6ed90956e.png",
@@ -1843,28 +1107,12 @@
             "crc": 3120007183
         },
         {
-            "key": "sd:art:22e2c78f77a9574ba6d909c6ed90956e.png",
-            "file": "webgl/artwork-428a845f48aa8ef5f16f9ca78e114c7e.bundle",
-            "hash": "437bf978ffa3d9d55b18202dc9d641b0",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 265497332
-        },
-        {
             "key": "art:d080772ea12559ceaddcb63b590de13c.png",
             "file": "webgl/artwork-204a39f20bc47a0d0759328044ff9269.bundle",
             "hash": "7b16e82f9c3a57e732a46158cbf959ac",
             "assetName": "artwork",
             "kind": "artwork",
             "crc": 4161761478
-        },
-        {
-            "key": "sd:art:d080772ea12559ceaddcb63b590de13c.png",
-            "file": "webgl/artwork-7790b82dc2d0549b0910de166b889ff8.bundle",
-            "hash": "bc85864e036bc85e0d80fe2c6c7e2a55",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 4245555148
         },
         {
             "key": "art:13cf90df071657c19ba148e57a3e4f5b.png",
@@ -1875,28 +1123,12 @@
             "crc": 4258706054
         },
         {
-            "key": "sd:art:13cf90df071657c19ba148e57a3e4f5b.png",
-            "file": "webgl/artwork-fcbf6cb9879a83d90e14d29e17438f4c.bundle",
-            "hash": "876948bc281fd738366356eebd3283df",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 1106823754
-        },
-        {
             "key": "art:1fc9b08308965495bb190a431787f0d6.png",
             "file": "webgl/artwork-9297179c98bf8cfe53c7566abeb9ae80.bundle",
             "hash": "44170048282e0ae8e62c8d895cf5c69c",
             "assetName": "artwork",
             "kind": "artwork",
             "crc": 2956463714
-        },
-        {
-            "key": "sd:art:1fc9b08308965495bb190a431787f0d6.png",
-            "file": "webgl/artwork-ac56970bcd9d4a74cb1d2b3c0bf78da1.bundle",
-            "hash": "0552d6a261c33e4f7de292704e5d93cd",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 3184523569
         },
         {
             "key": "art:34328911fcda515288308a269dfc9a5c.png",
@@ -1907,28 +1139,12 @@
             "crc": 1468342645
         },
         {
-            "key": "sd:art:34328911fcda515288308a269dfc9a5c.png",
-            "file": "webgl/artwork-9727e48f89f3d9c5cab9a6fff7da3f63.bundle",
-            "hash": "c59b7e3f0ceb6cd8b9ed5cbfb20891a8",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 2160862064
-        },
-        {
             "key": "art:e91769c3bde6530a963dda0a3f84c126.png",
             "file": "webgl/artwork-9f5bff017e398881c5ac4e4980adfbb9.bundle",
             "hash": "30fdf1748c5b25f47c36e2ee08d54500",
             "assetName": "artwork",
             "kind": "artwork",
             "crc": 2923336250
-        },
-        {
-            "key": "sd:art:e91769c3bde6530a963dda0a3f84c126.png",
-            "file": "webgl/artwork-7966508d9f7d0c94fe96e2aedf619b1c.bundle",
-            "hash": "51c6653a79aca5a90f547f3f57238acf",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 2384532574
         },
         {
             "key": "art:f61970cadb9654a68b65abe4fe54f34a.png",
@@ -1939,28 +1155,12 @@
             "crc": 4231548374
         },
         {
-            "key": "sd:art:f61970cadb9654a68b65abe4fe54f34a.png",
-            "file": "webgl/artwork-05b8076db8d6c90dcb14ae886bbc37dd.bundle",
-            "hash": "b5400c9311ab3cd4268dd0642136bb72",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 1782781219
-        },
-        {
             "key": "art:34774207def8554e961f2ea1372e86f2.png",
             "file": "webgl/artwork-3956f1ae980775ae8138018405c38b87.bundle",
             "hash": "ff6f80f398941ab1fea2fceb1bbe1df5",
             "assetName": "artwork",
             "kind": "artwork",
             "crc": 3133589115
-        },
-        {
-            "key": "sd:art:34774207def8554e961f2ea1372e86f2.png",
-            "file": "webgl/artwork-3d7078bd7c6bb2a936a8007346f251b3.bundle",
-            "hash": "ab4389a5210ee166e9f8570dae88ef20",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 839479136
         },
         {
             "key": "art:e3f717897f4b5185b2358963141e0ab3.png",
@@ -1971,28 +1171,12 @@
             "crc": 3282016003
         },
         {
-            "key": "sd:art:e3f717897f4b5185b2358963141e0ab3.png",
-            "file": "webgl/artwork-9d182a19f301f29d8944b410b4cb1e74.bundle",
-            "hash": "34255ec305c426f9293fc7f20c4e3604",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 3091243507
-        },
-        {
             "key": "art:402a9f07ae76562bbd43685ef26babbd.png",
             "file": "webgl/artwork-6aaf0abc533e6ba6764e50bac36f2cec.bundle",
             "hash": "1ef2a5451660db23ec54f8f76b8204b9",
             "assetName": "artwork",
             "kind": "artwork",
             "crc": 3879309660
-        },
-        {
-            "key": "sd:art:402a9f07ae76562bbd43685ef26babbd.png",
-            "file": "webgl/artwork-7cfcc4f5e06f6889be1630e9b01c373d.bundle",
-            "hash": "dd3d8ac8a5ec55ce1caada70f8456fed",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 1201207676
         },
         {
             "key": "art:5681526e52f85e89803e4185090f9581.png",
@@ -2003,14 +1187,6 @@
             "crc": 1492736371
         },
         {
-            "key": "sd:art:5681526e52f85e89803e4185090f9581.png",
-            "file": "webgl/artwork-8e7640b135dad5d5f3ca49c8dafed157.bundle",
-            "hash": "ea321599728add7ac2fda69c92b6ff95",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 1111084400
-        },
-        {
             "key": "art:ebcd0cd783545ff2a7869c1e1beacaa3.png",
             "file": "webgl/artwork-41644a18606b88e4e34c3b44ac87d134.bundle",
             "hash": "a06c7f2b1f5e4f8eab6b343c15e3d2ef",
@@ -2019,28 +1195,12 @@
             "crc": 288759445
         },
         {
-            "key": "sd:art:ebcd0cd783545ff2a7869c1e1beacaa3.png",
-            "file": "webgl/artwork-df6ed4c001c1db6ec12fd42f9abb51c9.bundle",
-            "hash": "9e51bff2cdbb401f9ae3ffb277467320",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 4220170763
-        },
-        {
             "key": "art:da843876fea95594b8a132e419d5da6b.png",
             "file": "webgl/artwork-9323c1843d343c64989bda09fd44e308.bundle",
             "hash": "c253772301d4acb2e923b9baa0b3cd72",
             "assetName": "artwork",
             "kind": "artwork",
             "crc": 1268857064
-        },
-        {
-            "key": "sd:art:da843876fea95594b8a132e419d5da6b.png",
-            "file": "webgl/artwork-d1f799e79ae6fa44cb5a6e4ca33ca054.bundle",
-            "hash": "571dc3c3e94024c3831cc76e5c118991",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 899781183
         },
         {
             "key": "art:c1e7a397c120401384267ae4e40a2d91.png",
@@ -2059,14 +1219,6 @@
             "crc": 1101727616
         },
         {
-            "key": "sd:art:c1e7a397c120401384267ae4e40a2d91.png",
-            "file": "webgl/artwork-2bb99b4119145771c7cba899ab52e13c.bundle",
-            "hash": "6d4c18ed67d78edab5f9ac5da6b76082",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 3712769666
-        },
-        {
             "key": "art:3799f5b914954df79fb106ef55d5de38.png",
             "file": "webgl/artwork-0c037e28aa6c7fe87f76ba312be0a820.bundle",
             "hash": "524084bd994d83c6c87726d91dacce5f",
@@ -2081,14 +1233,6 @@
             "assetName": "figure",
             "kind": "figure",
             "crc": 2956261152
-        },
-        {
-            "key": "sd:art:3799f5b914954df79fb106ef55d5de38.png",
-            "file": "webgl/artwork-c1d336737d2c381777d3617a1bd5d807.bundle",
-            "hash": "bb6657ac2e0dadfa849822f30c3953dd",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 50846067
         },
         {
             "key": "art:084081ade47549049c2b5da8913a133e.png",
@@ -2107,14 +1251,6 @@
             "crc": 360874112
         },
         {
-            "key": "sd:art:084081ade47549049c2b5da8913a133e.png",
-            "file": "webgl/artwork-399844decf5341b7b3084a78ca3e5478.bundle",
-            "hash": "60b5fac0e453c2802c394ff8f4052e4b",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 1363822552
-        },
-        {
             "key": "art:c3fc5f7cd93a4e1a9af94ac3dac9b219.png",
             "file": "webgl/artwork-6175fb3403de28ffea187944da7bc569.bundle",
             "hash": "2de09f81083f1cfc8d1174c3ab396653",
@@ -2129,14 +1265,6 @@
             "assetName": "figure",
             "kind": "figure",
             "crc": 2371547904
-        },
-        {
-            "key": "sd:art:c3fc5f7cd93a4e1a9af94ac3dac9b219.png",
-            "file": "webgl/artwork-e5e8a2367a02675ed4db9622241cd581.bundle",
-            "hash": "e1bc161378155bbfb083c4d70e8c16b2",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 3566849796
         },
         {
             "key": "art:73a7a0b27c5a437c9463a5e185ebbfcd.png",
@@ -2155,14 +1283,6 @@
             "crc": 4078035616
         },
         {
-            "key": "sd:art:73a7a0b27c5a437c9463a5e185ebbfcd.png",
-            "file": "webgl/artwork-6c661cae02a2f932312c7c985da6d387.bundle",
-            "hash": "c1b14b620f31462e52f8a4a17b1356d1",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 1024219022
-        },
-        {
             "key": "art:7d847ed9de89401c86d3c28ab423890c.png",
             "file": "webgl/artwork-189005063e5def7ab28f1321512d582b.bundle",
             "hash": "ef810759b4de0ddf0fd162e0319abc1b",
@@ -2177,14 +1297,6 @@
             "assetName": "figure",
             "kind": "figure",
             "crc": 1588457708
-        },
-        {
-            "key": "sd:art:7d847ed9de89401c86d3c28ab423890c.png",
-            "file": "webgl/artwork-52f89619ab760a34cd2fb3f379fa9e25.bundle",
-            "hash": "a401ba45ed68102ca64bb31c625ccbd2",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 1549457991
         },
         {
             "key": "art:ab37631bf56d4572bfc07b40a56ca2a5.png",
@@ -2203,14 +1315,6 @@
             "crc": 926347571
         },
         {
-            "key": "sd:art:ab37631bf56d4572bfc07b40a56ca2a5.png",
-            "file": "webgl/artwork-c31cc2762915aec0edc93aa6c40131a3.bundle",
-            "hash": "f4f10147e86d2312742913b3b02427bc",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 681644205
-        },
-        {
             "key": "art:50117bc9171f43f5b5e24b5b3d1b1daf.png",
             "file": "webgl/artwork-5783ae33fbae2fcb44b2b851e12b121d.bundle",
             "hash": "69690da16393d357ec0380f4cc5db1c6",
@@ -2225,14 +1329,6 @@
             "assetName": "figure",
             "kind": "figure",
             "crc": 996547630
-        },
-        {
-            "key": "sd:art:50117bc9171f43f5b5e24b5b3d1b1daf.png",
-            "file": "webgl/artwork-f2663980c1c479c695bd4bdb45aae1d2.bundle",
-            "hash": "cb639a20374a4108e690719134fc7832",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 2721792939
         },
         {
             "key": "art:95261ff9fa094c48bfaecb5310283a2a.png",
@@ -2251,14 +1347,6 @@
             "crc": 2285169714
         },
         {
-            "key": "sd:art:95261ff9fa094c48bfaecb5310283a2a.png",
-            "file": "webgl/artwork-a59e99fb5883510418124ae4ffb4994c.bundle",
-            "hash": "a72fde12efd0443b38db5425842271f1",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 66255394
-        },
-        {
             "key": "art:7326ef8e6aed4fc98fcb6583e9d8f340.png",
             "file": "webgl/artwork-ad82c616ea406771e26240c6657419ad.bundle",
             "hash": "97291165d50459cbb4395571af7b0683",
@@ -2273,14 +1361,6 @@
             "assetName": "figure",
             "kind": "figure",
             "crc": 1111643561
-        },
-        {
-            "key": "sd:art:7326ef8e6aed4fc98fcb6583e9d8f340.png",
-            "file": "webgl/artwork-c46ac45f023a488b1ba04f71c9a26db5.bundle",
-            "hash": "0b1fcabd4fe1a4fafaa087c07df3377d",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 3271547350
         },
         {
             "key": "art:ab60043e7e5042cd8a0cb0b111e7bed0.png",
@@ -2299,14 +1379,6 @@
             "crc": 1786145164
         },
         {
-            "key": "sd:art:ab60043e7e5042cd8a0cb0b111e7bed0.png",
-            "file": "webgl/artwork-3206901605fd0904aa18ca9a1200ab07.bundle",
-            "hash": "c6c694e2e62a3fd533485331c610880e",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 2872251632
-        },
-        {
             "key": "art:ed3b570c518e486f9b7d5571630cdb2d.png",
             "file": "webgl/artwork-765a1510c6a613998ef073c872e953c9.bundle",
             "hash": "7a16e231f16229395c3527f78894f5fc",
@@ -2321,14 +1393,6 @@
             "assetName": "figure",
             "kind": "figure",
             "crc": 1848648185
-        },
-        {
-            "key": "sd:art:ed3b570c518e486f9b7d5571630cdb2d.png",
-            "file": "webgl/artwork-34c2fbca78e51f0219588b07f47f4360.bundle",
-            "hash": "847d60c0f484e483b0e1c6c4a13fcac4",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 1231912809
         },
         {
             "key": "art:d18be25764074f2c8047e9292c0aa33f.png",
@@ -2347,14 +1411,6 @@
             "crc": 585112027
         },
         {
-            "key": "sd:art:d18be25764074f2c8047e9292c0aa33f.png",
-            "file": "webgl/artwork-ffafbf79de6e640231bd97c398495555.bundle",
-            "hash": "e7dc67e013a521785750514cb417e530",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 1452207567
-        },
-        {
             "key": "art:c6cae1b44afe493c811afb8860a8999e.png",
             "file": "webgl/artwork-f351332ca2046dc97a0008a44108e1a5.bundle",
             "hash": "202e2d9cb41350ae01ea963123a82436",
@@ -2369,14 +1425,6 @@
             "assetName": "figure",
             "kind": "figure",
             "crc": 3130163425
-        },
-        {
-            "key": "sd:art:c6cae1b44afe493c811afb8860a8999e.png",
-            "file": "webgl/artwork-d039af25ed7b121c19e7a32da249d2c2.bundle",
-            "hash": "5fd91df2063e6963930c7ed427d5e185",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 586223357
         },
         {
             "key": "art:8a403d9c77c24b88a01dd0b097f0c5c4.png",
@@ -2395,14 +1443,6 @@
             "crc": 2254589017
         },
         {
-            "key": "sd:art:8a403d9c77c24b88a01dd0b097f0c5c4.png",
-            "file": "webgl/artwork-63acdf420cfca38c9f0613a65fbecc69.bundle",
-            "hash": "1443ca40ccf7d9f2de2b8ed6168c9649",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 412690833
-        },
-        {
             "key": "art:6d6a08457f1043888ada432762dbf94d.png",
             "file": "webgl/artwork-f4f318c23db8b042e51736d49af0c329.bundle",
             "hash": "bc9da6e89107c844b91f4dfa7e9bf14f",
@@ -2417,14 +1457,6 @@
             "assetName": "figure",
             "kind": "figure",
             "crc": 1764065972
-        },
-        {
-            "key": "sd:art:6d6a08457f1043888ada432762dbf94d.png",
-            "file": "webgl/artwork-59e28a7747e0330c97301702fd8d4752.bundle",
-            "hash": "bf39c81472895e6dfc084b6f979a5989",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 1609159502
         },
         {
             "key": "art:29b652e42f6c43059796b9c4ba075640.png",
@@ -2443,14 +1475,6 @@
             "crc": 3890617117
         },
         {
-            "key": "sd:art:29b652e42f6c43059796b9c4ba075640.png",
-            "file": "webgl/artwork-4fdb8d70129de888d95c609c07f3fb57.bundle",
-            "hash": "9201b3fb9441ae8e5ad1752474cd7934",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 1876319915
-        },
-        {
             "key": "art:18dd17a7ce644d58bd7f913920e128be.png",
             "file": "webgl/artwork-df77d602033b32428bbd9e812d70fd58.bundle",
             "hash": "2de2224420d8bd922a769c580acaa377",
@@ -2467,28 +1491,12 @@
             "crc": 346679987
         },
         {
-            "key": "sd:art:18dd17a7ce644d58bd7f913920e128be.png",
-            "file": "webgl/artwork-54e42ac60fcfd685009f124e020d5029.bundle",
-            "hash": "ef9d79a676ab243c37b7b3fb1f3e2e95",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 69110018
-        },
-        {
             "key": "art:fdfe7ee87b385e558be1fd655f0b7ac7.png",
             "file": "webgl/artwork-c44a90e71a876845a332928bb2d34df4.bundle",
             "hash": "7b9d63e1507dac018060a7781a1a52b8",
             "assetName": "artwork",
             "kind": "artwork",
             "crc": 3525329029
-        },
-        {
-            "key": "sd:art:fdfe7ee87b385e558be1fd655f0b7ac7.png",
-            "file": "webgl/artwork-34ee8105dab40bd7c19796aa3290b164.bundle",
-            "hash": "908b6748f739d5d2f624a4447513c3ef",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 3972834114
         },
         {
             "key": "art:f252b207337c5b8894ee224256a5560d.png",
@@ -2499,14 +1507,6 @@
             "crc": 957591631
         },
         {
-            "key": "sd:art:f252b207337c5b8894ee224256a5560d.png",
-            "file": "webgl/artwork-9bb3fb8837ac6f11e13cc7f8e5981965.bundle",
-            "hash": "5f1bc07dd8a5ae931854c45f056189f7",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 1350684613
-        },
-        {
             "key": "art:160baadf5b625f13b50a0a3c21e72b15.png",
             "file": "webgl/artwork-afb6b34d5d1bd6fd8c653155be29969c.bundle",
             "hash": "cc54d846d4b56c7d7900c78804ab0390",
@@ -2515,12 +1515,1012 @@
             "crc": 2000351933
         },
         {
+            "key": "sd:art:05930bb701735f95974d192a461ef930.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "335db6113fd005442b7360645d1fbf8e",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:084081ade47549049c2b5da8913a133e.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "c29c2736be4f1bd564b5ed917ee81e15",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:0a956bf673625fb3a88b474dbfa08569.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "c08f888e7fcfded3de67546a88fbf199",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:0b18127ddccc546cb330c13b39973ed0.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "0e2a1a600ff15d7d92ea0011e3c4807e",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:0b70c5facf8e58a899a937b8b68b67fe.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "10fbb45ef89653a8446388b47c573d6a",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:10f9e85d36ce4362b498992dadf4230c.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "1c8f48851b0617b8b7888e597f8a4d22",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:118b499112164d46b895b58cfa98a23f.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "2108c758b3b1d58c18c98838099642c9",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:12ad7c23c48a4c6f8eff751bbebc9988.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "98d4608f869b55ea54a90c4113363b0c",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:13cf90df071657c19ba148e57a3e4f5b.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "561ebf8e4e4834e840fa7348bdd43ab8",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
             "key": "sd:art:160baadf5b625f13b50a0a3c21e72b15.png",
-            "file": "webgl/artwork-1dc53feaf24ce7b482bcc0d9ce61ac99.bundle",
-            "hash": "d294b2fb90d339134fd821ecb94eaa10",
-            "assetName": "artwork",
-            "kind": "artwork",
-            "crc": 2048857383
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "18013f4ed5929d9173f2d8aae0824ede",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:16888b66f031457991db9d92838dd420.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "f73113024e48f16fcceb99e34090c0b7",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:16f09a41029b46b3a99c2e2901e02a17.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "482fec6f67b16aabb0edad4f935f0d62",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:18dd17a7ce644d58bd7f913920e128be.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "19b822e9c2dbe5478c8e44f6b4dd691e",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:1fc9b08308965495bb190a431787f0d6.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "c8e8e138d2991f01b8aa4ca9078e16e0",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:22b3a4df0f9e4403a75bd174632d196c.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "79ba2cca0e5b3ff1f674dc7297f64737",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:22e2c78f77a9574ba6d909c6ed90956e.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "5da28034275d25c5e7091d3736b5370d",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:259989f8bdb94ea69c41c0d45e377797.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "4e400d6ce28d68027c54ad31b5e30b6f",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:287ae274f6ca4443800339eec95b79c4.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "734cbfe1ac83edaf231e7afa5c0ed557",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:29b652e42f6c43059796b9c4ba075640.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "5754ca911c32ace2d0e91fc06280ef70",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:2a71ffcfe26757d9b4aab80bb0bd0a86.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "6a84ae77c33ba15aaab064b71725f927",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:2dc52a00a5e15a87bad13db97a34afea.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "528915e0a925c77c958bdf4812150ad9",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:32b65af5e98c4ce789101aca223aab3c.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "4739c517ca6268c587802771cf685f6b",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:32d7ecc38517462d84efef3bde9c805d.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "b28ad4787cdd715d90a55f6ae4daee67",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:34328911fcda515288308a269dfc9a5c.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "582ec0ff5c5477c494b987a2ae52ab63",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:34774207def8554e961f2ea1372e86f2.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "298de7b9aea78737999f22f270c8979e",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:3799f5b914954df79fb106ef55d5de38.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "c80a16056593327d2783c758386ee57d",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:37a1f487f6b45435b77e19a214266531.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "9e2fb5c527161b7331b38bd4304ae72b",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:402a9f07ae76562bbd43685ef26babbd.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "ac2b0b6c04effa3d000259f8f6ef867b",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:4685c60f4b715bdcbaacf123a71f2113.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "f6e09c2d2d90e6d83e675516baf9aae6",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:4bf077b595f44280a6076964ab4e5c62.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "440589f3aedb093db922a8dbd0c4e71d",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:4cfd7e6da7e14998a2c2a707eb0411d2.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "bc43e7467daa1c1849dcaa83636f103d",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:4facb582cecf4688b4380bb6c0abf47e.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "4f721e9721afdb8207bacf79fabce0e2",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:50117bc9171f43f5b5e24b5b3d1b1daf.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "d658748e133b1bbef9af6f2e28fa0f7f",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:518d4eb863395b6e9c50bbbaea9d10d5.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "8867461b0265095e488aebc3a7515218",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:519fcc13716a427fa885dd08ebf87ee6.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "344bd1d29607b3266ac02c47f1bb930c",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:5345a24545d24102b314e0ca79f95bf7.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "0bef12758e891bbb9545da5c5eb9d965",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:56360fbb978f4383a4940c198c48e930.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "1ee1ed5a73a434f0f2441ee0940a59b6",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:5681526e52f85e89803e4185090f9581.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "a831ae55ac2839a2f98578efa0b82397",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:5a025410c1584fc39162349fd1f9c3bb.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "37145cf9e915c704d093d1e92b95194a",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:5fbbc30e79bb43b3aa519e32f172a348.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "f0b960941b3bbed3d9ffb13df4a4b519",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:615102cdbb4f4d34b05c7e5b923b8da4.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "ad47bfa072fbaca89678b970dfc3f813",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:652a065d1cfe464db2b7fe0ad8fb458b.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "d8cf4f50a71d346cbaf7cc5adaa395f8",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:6d6a08457f1043888ada432762dbf94d.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "bda0390def2fc4ca87f903fd8eacfd2f",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:6f26c0f878e64f9aa4d5821fe9e38be9.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "43364114b86e4743be78be220506ff6a",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:72c4cb54e407538ba6db7ce7a2690778.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "2bfa8d8072e0914841550c9a9ce225a8",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:7326ef8e6aed4fc98fcb6583e9d8f340.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "fa2f85bd186cd6ca5b505b1107fb5ac6",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:73a7a0b27c5a437c9463a5e185ebbfcd.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "a8c334956f15ad1fcb72ddaadbc09f88",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:7657b3086a3c55baa050f2d75b5c66de.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "31f480239bec5fc13f0a3d565a0bd313",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:7690b0debbac5b029d712f6f77a78ee9.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "f0b46cc775c3af0f4d198268c96daf57",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:79b851f6d9f9447a9fc1b5a8c1f5c650.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "fa95c83c2985e8986023d1381c4654af",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:7d847ed9de89401c86d3c28ab423890c.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "097f71b8432a2fa68bdcb3042caa074c",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:7e86899859ea452884f98d33028bad0b.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "b42f963ba728694bce93e9077fda3b1a",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:7fc855d0a5c04e8f81ea8c6de8930b72.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "384cdf19334c589a7d4f0b40feba0aa9",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:80212b73ba684174b7ca023af747a821.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "17ca4a1eea717882271134615dbd7273",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:810fb107fe5f537c9e276ee094c1958b.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "86d719969b5ef7a6c778a69640b5f49a",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:884127865eee5f818f7b6b5f9ad9064f.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "531aeed12cb89af4341c3e0aab0480ce",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:8896b8c24d134e6d8efcfeca6015092e.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "7d200cd935e89a1510ee714ba2ecea62",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:8a403d9c77c24b88a01dd0b097f0c5c4.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "6a1e80525fe5dc5e6dbdd5cc8169a7b4",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:8e1fbaa55ce64a76a042006c89c26f7f.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "54df261285b2cfc49199cd4345fb38fb",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:90c5ddb2d18f4118b51ad4a6a4eff4e5.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "84903077f0b652c6b37b0206fb92cbb7",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:95261ff9fa094c48bfaecb5310283a2a.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "fc662dcd3bb9fb5fadf5696bff2c58b5",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:98b65b88f9f05a3cb6495301a318caa0.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "85165ea171cde69caea0df68dce63981",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:999fbf249e505170beffc7f5d5ca44ef.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "ab7fa98c816663a28563137f78a9527f",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:99ce24a286e156899f8a46c97864f00d.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "9e8f0dd57e248b08379350972da294a7",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:aab4d11b87154cf4ae8a2adfb08e66ae.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "4f3350f647300537960cd5927643aa66",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:aabfdaa0dd4540739288ac1378cba5e7.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "df423b0850156ee1acd4e0f308351466",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:ab37631bf56d4572bfc07b40a56ca2a5.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "ac7721f3be53593610888ad2bc4002ff",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:ab60043e7e5042cd8a0cb0b111e7bed0.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "c3a4c967bb3ded277c673f8fba18ffb9",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:aed27b79f6d353f5b9d90c7bc2f9035f.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "805c8264d5006f7054ae97e3979cdca4",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:b044da5f183f5f909bec749ac88bd8b5.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "08177c3d97ea7b1311fd9377ea346071",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:b59556553b4c4519b2885cd72a474410.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "53581f925bfca2946c2ef8ee08155691",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:b6a74f119ec842728fe4da3c034f1dc0.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "0219d362b805f20bd8c4915c1f2118c8",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:b8524abc308d446d9f32ebd2cde65410.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "3cef127b6e9200440e7d33ed35933d93",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:b951f053a32d4739915c46348b3e7013.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "b902213f87cbbd4f0dfe5ca2aafe3c56",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:bd6af5cd07dd4380b16ed426eaf8b16c.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "c424dd7a2f5bacd3a5c3e6484f3ef852",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:c1e7a397c120401384267ae4e40a2d91.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "6362c45b86097f3a6096faaf9eb21333",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:c3fc5f7cd93a4e1a9af94ac3dac9b219.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "cc6dadc142fd175cb0e09d3f705f998d",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:c639a7aa48c84d7c886d8a74299d05a0.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "89ac85f641f7acac39940a34fcb2671c",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:c6cae1b44afe493c811afb8860a8999e.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "b7fac9b7107fd99d5c6e477dbf85433c",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:c9be373ed3265babaa47b0c61d4fc153.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "a24db659d4c6f6f25eb93414f4a7e602",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:ca2fb65e150d4760aa89ff2f07871e7e.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "998f33900150e650f7851a990a2f0899",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:cb9f5fdb94e150d6a470886cdef31199.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "e40a4c404a1f88b9e78e92d8c3e78c41",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:d080772ea12559ceaddcb63b590de13c.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "142a356821b631c45f466215e5bea47f",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:d18be25764074f2c8047e9292c0aa33f.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "a9ce756ef4f82b26e9dfdef399f65593",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:d8f93426d72b5503b4a92a31a2634c43.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "23299ab248985c30c90fd8d06f079ae6",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:da843876fea95594b8a132e419d5da6b.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "675dc2aeae1b2d627b7f02e9e79e484f",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:e2410a9ea1ec5bbb95c4ab88d9924fa6.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "7d45b3f15cf9c5770e1d2754c68329e3",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:e247ee8ad68245158e65dcd321c45188.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "38e8bcf308768f92dda290ea2491b95e",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:e3f717897f4b5185b2358963141e0ab3.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "fd77f62740ea6e7676589f1cb7666484",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:e54f89f20c4f41459097b5b4939fbe7b.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "b98937b4e766ec770fde6224649d543b",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:e91769c3bde6530a963dda0a3f84c126.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "141731cea8ceba482e932cdd76769e07",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:eb4567ff413945e681c78f8a2647923b.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "36e1a96dd55f23cdc5331556f8777701",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:ebcd0cd783545ff2a7869c1e1beacaa3.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "e94ae2af97e27038f67372b1cafa4b4f",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:ec1d03c981a94bd9a2088b547e98cd50.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "80e1c54f0a6c81d6fb6b0a4be01108da",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:ec61aca106ff449c9afd79fb773b5460.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "e263656fc45524a35ac4626782fed5a0",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:ed3b570c518e486f9b7d5571630cdb2d.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "731918a8cd685a93d4f21c1db8be8799",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:f1eb0ce912b0506cbd0afd082acb2243.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "e3e66d2788ccddea0f8cc443a6743f85",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:f252b207337c5b8894ee224256a5560d.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "4ff7503e2b87deab21e46d253a58224c",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:f61970cadb9654a68b65abe4fe54f34a.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "b65621ab08cd67a223d1bffc16c83252",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:fa83d0fe83f14b60bf62c3f4a6b65225.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "d4c78f4b51dfff297447fc7221559c85",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:fdfe7ee87b385e558be1fd655f0b7ac7.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "1bf184e06bc9a4fad4aa7dc8bc4d1f64",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:art:fe4abda1cc894ff49c4e4f33fb77b1e9.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "37c83757b42848e9406d4fc24f67cce9",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/ArmorBreak.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "c8ad89c93e9e0a06387d8d9eac5e3057",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/Battlefield.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "303f9daeb862cca07aeef849f3698bb4",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/Corrosion.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "4bc7bbd004705b243887ff7de6b2b715",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/Disable.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "fcf86ea82e5d0514cdaf8d044784351c",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/DisableAll.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "407c7450343b4d1ee8b511fca7a59a8b",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/Dispel.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "a290f38f07880ce81f32cc6c5c2b0148",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/Efficiency.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "31600f22e73c478e51b34c785a205197",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/ExposedCore.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "27ee4af11b687ff37cd6c2b689c5487f",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/FieldRepair.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "6a9f39d7df6ec6ce491f70c86b4f162b",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/LongToll.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "a73b8211e91e90fb972bcd3bd1479f1f",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/LowGravity.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "5badcfe7eb98e75e201cad736a5bd2ea",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/ManaStorm.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "627a4b85b86b132b0fc884f193f7f699",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/ManaToll.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "2b49f1e9a0a008f7809530e9d09ea53f",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/Overdrive.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "a56cef4f0f634a896fd1211b86f3cc4c",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/PiercingShot.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "6257507c8e4aa059f5b589560e7845d1",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/PrecisionShot.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "3cdd7bedcb7e1c20b2675a7919b8721a",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/Recharge.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "510e64d42dd805cf2de9b712d32bb16f",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/Reload.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "c4ba082b2dda1c1c09f526744760c8b4",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/RepairWave.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "6bf919bd3de59148fcc27c206c8dccc0",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/Resupply.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "d9911186a3ad150a7f1c7911f278357e",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/Scout.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "31f2c3e5a4e6c1cfdbf8520c38b849d7",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/Shockwave.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "9b13b253a11dd9bb75e069a6bb98f3f3",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:native-art:Assets/Resources/CardArtwork/Magic/Surge.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "e1cbdb857833e4e21b7e9dd2cd42be75",
+            "kind": "artworkPack",
+            "crc": 2982828912
+        },
+        {
+            "key": "sd:native-art:Assets/Resources/CardArtwork/Sanji.png",
+            "file": "webgl/artwork-sd-d9c2aed4788ec6f7ebe16dec3be3d4c0.bundle",
+            "hash": "ade93e14d609ab164cf1eae000bc7b97",
+            "assetName": "69df0e68ca73b205f42064542b32e1ec",
+            "kind": "artworkPack",
+            "crc": 2982828912
         }
     ],
     "cards": [
